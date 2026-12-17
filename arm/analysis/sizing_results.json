@@ -1,0 +1,218 @@
+{
+ "mass_source": "CAD",
+ "static_full": [
+  0.0,
+  14.508,
+  4.464,
+  1.329,
+  -0.0
+ ],
+ "static_empty": [
+  0.0,
+  8.526,
+  1.424,
+  0.054,
+  -0.0
+ ],
+ "link_mass": {
+  "turret": 2.542,
+  "upper": 1.566,
+  "fore": 0.732,
+  "wrist": 0.432,
+  "tool": 1.046
+ },
+ "inertia_J1_J2": [
+  0.711,
+  0.693,
+  0.12,
+  0.018
+ ],
+ "worst_static": [
+  0.0,
+  14.508,
+  4.466,
+  1.332,
+  0.223
+ ],
+ "worst_dynamic": [
+  2.16,
+  15.788,
+  5.002,
+  1.536,
+  0.247
+ ],
+ "drives": {
+  "J1": {
+   "ratio": 24.0,
+   "eff": 0.941,
+   "rpm": 300,
+   "speed": 75.0,
+   "T_avail": 8.65,
+   "SF_static": null,
+   "SF_dynamic": 4.01,
+   "inertia_ratio": 150.6,
+   "T_motor_hold": 0.0
+  },
+  "J2": {
+   "ratio": 100.0,
+   "eff": 0.912,
+   "rpm": 375,
+   "speed": 22.5,
+   "T_avail": 33.41,
+   "SF_static": 2.3,
+   "SF_dynamic": 2.12,
+   "inertia_ratio": 8.5,
+   "T_motor_hold": 0.159
+  },
+  "J3": {
+   "ratio": 50.0,
+   "eff": 0.912,
+   "rpm": 375,
+   "speed": 45.0,
+   "T_avail": 16.7,
+   "SF_static": 3.74,
+   "SF_dynamic": 3.34,
+   "inertia_ratio": 5.8,
+   "T_motor_hold": 0.098
+  },
+  "J4": {
+   "ratio": 8.0,
+   "eff": 0.96,
+   "rpm": 150,
+   "speed": 112.5,
+   "T_avail": 3.07,
+   "SF_static": 2.31,
+   "SF_dynamic": 2.0,
+   "inertia_ratio": 33.6,
+   "T_motor_hold": 0.173
+  },
+  "J5": {
+   "ratio": 5.0,
+   "eff": 0.97,
+   "rpm": 200,
+   "speed": 240.0,
+   "T_avail": 0.48,
+   "SF_static": 2.17,
+   "SF_dynamic": 1.97,
+   "inertia_ratio": 28.5,
+   "T_motor_hold": 0.046
+  }
+ },
+ "spring": {
+  "best_Nm": 10.0,
+  "peak_without": 14.51,
+  "peak_with": 4.67,
+  "unloaded_share_without": 11.0,
+  "unloaded_share_with": 74.8
+ },
+ "elbow_motor_at_shoulder_saves_Nm": 1.17,
+ "power_loss": {
+  "J2": {
+   "static": 14.51,
+   "passive": 2.99,
+   "t90": 0.46,
+   "drop_mm": 6.4,
+   "drop_deg": 0.6,
+   "pin_N": 14.5,
+   "peak_rest": 42.6,
+   "peak_moving": 46.4,
+   "gearbox_peak": 50.0
+  },
+  "J3": {
+   "static": 4.46,
+   "passive": 1.38,
+   "t90": 0.38,
+   "drop_mm": 3.2,
+   "drop_deg": 0.6,
+   "pin_N": 4.5,
+   "peak_rest": 15.5,
+   "peak_moving": 19.2,
+   "gearbox_peak": 20.0
+  }
+ },
+ "K": {
+  "J1 bearing stack": 17000,
+  "J2 gearbox + shaft": 5676,
+  "J3 gearbox + shaft": 1220,
+  "J4 belt": 1676
+ },
+ "deflection": {
+  "J1 bearing stack": [
+   0.521,
+   0.215
+  ],
+  "J2 gearbox + shaft": [
+   1.559,
+   0.643
+  ],
+  "J3 gearbox + shaft": [
+   1.134,
+   0.772
+  ],
+  "J4 belt": [
+   0.103,
+   0.099
+  ],
+  "Turret": [
+   0.6,
+   0.25
+  ],
+  "Upper arm": [
+   1.108,
+   0.564
+  ],
+  "Forearm": [
+   0.283,
+   0.211
+  ]
+ },
+ "deflection_total": [
+  5.31,
+  2.75
+ ],
+ "deflection_links_from": "FE",
+ "reducer_sag": {
+  "Printed cycloidal, low (242 N\u00b7m/rad)": 15.04,
+  "Printed cycloidal, REEPLA (764)": 4.77,
+  "Printed cycloidal, best found (1468)": 2.49,
+  "EG23 planetary, PLE60 class (7907)": 0.46
+ },
+ "power": {
+  "joints": {
+   "J1": {
+    "mech": 3.0,
+    "copper": 0.2,
+    "total": 4.7
+   },
+   "J2": {
+    "mech": 6.8,
+    "copper": 0.6,
+    "total": 8.9
+   },
+   "J3": {
+    "mech": 4.3,
+    "copper": 0.2,
+    "total": 6.0
+   },
+   "J4": {
+    "mech": 3.1,
+    "copper": 0.7,
+    "total": 5.4
+   },
+   "J5": {
+    "mech": 1.1,
+    "copper": 0.6,
+    "total": 3.1
+   }
+  },
+  "aux": {
+   "gripper_servo": 13.6,
+   "brakes_hold": 2.8,
+   "nodes": 2.0
+  },
+  "all_joints_peak_W": 46.4,
+  "rated_current_bound_W": 75.6,
+  "psu_W": 211,
+  "amps_24V": 1.93
+ }
+}

@@ -1,0 +1,59 @@
+# Sheet 1: control box. 24 V supply, E-stop chain, relay, fuses, base node, USB-CAN.
+metadata: {title: "Robot arm harness, sheet 1: control box"}
+options: {fontname: Arial, bgcolor: WH, color_mode: SHORT}
+connectors:
+  PSU: {type: LRS-200-24 terminals, subtype: female, pinlabels: [V+, V-, PE, "N", L], notes: "Set to 24.0 V"}
+  INLET: {type: IEC C14 with switch, subtype: male, pinlabels: [L, "N", PE], notes: "T5A fuse in the inlet"}
+  K1: {type: Omron G2R-1A-E DC24, pinlabels: [COM, "NO", A1, A2], notes: "C1 220 uF 50 V and D3 1N4007 across A1-A2"}
+  ESTOP: {type: "Mushroom 22 mm, 2 NC, latching", pinlabels: [A1, A2, B1, B2], notes: "A = sense, B = relay coil"}
+  FUSE: {type: ATO blade block 6-way, pinlabels: [IN_M, F1 3A, F2 3A, F3 5A, F4 2A, IN_L, F5 3A], notes: "IN_M after relay, IN_L before relay"}
+  GND: {type: Ground bus bar, subtype: star point, pinlabels: [PSU, PE bond, J1, J2, TRUNK, NODE, CAN shield]}
+  NODE: {type: Base node ESP32 board, pinlabels: [24V_L, GND, SENSE, COIL-, VMOT, LOCK2-, LOCK3-, 6V_SERVO, SERVO_GND, PWM, CAN_H, CAN_L], notes: "R1 47 ohm in the COIL+ lead"}
+  USBCAN: {type: CANable 2.0, pinlabels: [CAN_H, CAN_L, GND], notes: "120 ohm jumper ON"}
+  ARM: {type: "Arm connector, GX20-10 panel", subtype: female, pinlabels: [24V_J2, 24V_TRUNK, GND_J2, GND_TRUNK, 24V_LOCK, LOCK2-, LOCK3-, 6V_SERVO, SERVO_GND, PWM]}
+  J1PWR: {type: SERVO42D J1 power terminal, pinlabels: [V+, GND, COM, EN, STP, DIR]}
+  J1SIG: {type: SERVO42D J1 signal terminal, pinlabels: [EVCC, EGND, IN_1, CAN_H, CAN_L], notes: "ID 1, jumper OFF"}
+  HALL1: {type: A3144 hall sensor J1, pinlabels: [VCC, GND, OUT]}
+cables:
+  W1: {gauge: 18 AWG, length: 0.2, colors: [BK, WH, GN], type: 300 V mains wire}
+  W2: {gauge: 18 AWG, length: 0.3, colors: [RD, RD], type: silicone}
+  W3: {gauge: 18 AWG, length: 0.3, colors: [BK], type: silicone}
+  W4: {gauge: 18 AWG, length: 0.2, colors: [RD], type: silicone}
+  W5: {gauge: 22 AWG, length: 0.8, colors: [RD, OG, WH, BK], type: 4-core}
+  W6: {gauge: 20 AWG, length: 0.5, colors: [RD, BK], type: silicone}
+  W7: {gauge: 20 AWG, length: 0.3, colors: [RD, BK], type: silicone}
+  W8: {gauge: 18 AWG, length: 0.3, colors: [RD, BK], type: silicone}
+  W9: {gauge: 22 AWG, length: 0.3, colors: [OG, BU, VT], type: hook-up wire}
+  W10: {gauge: 22 AWG, length: 0.3, colors: [RD, BK, OG, GY], type: hook-up wire}
+  W11: {gauge: 24 AWG, length: 0.2, colors: [YE, GN, BK], shield: true, type: shielded twisted pair}
+  W12: {gauge: 24 AWG, length: 0.5, colors: [YE, GN], shield: true, type: shielded twisted pair}
+  W13: {gauge: 26 AWG, length: 0.2, colors: [RD, BK, WH], type: ribbon}
+  W15: {gauge: 20 AWG, length: 0.3, colors: [RD, BN, YE], type: silicone}
+  W14: {gauge: 18 AWG, length: 0.1, colors: [GNYE], type: bond wire}
+connections:
+  - [{INLET: [1, 2, 3]}, {W1: [1, 2, 3]}, {PSU: [L, "N", PE]}]
+  - [{PSU: [V+]}, {W2: [1]}, {K1: [COM]}]
+  - [{PSU: [V+]}, {W2: [2]}, {FUSE: [IN_L]}]
+  - [{PSU: [PE]}, {W14: [1]}, {GND: [PE bond]}]
+  - [{PSU: [V-]}, {W3: [1]}, {GND: [PSU]}]
+  - [{K1: ["NO"]}, {W4: [1]}, {FUSE: [IN_M]}]
+  - [{FUSE: [F5 3A]}, {W5: [1]}, {ESTOP: [B1]}]
+  - [{K1: [A1]}, {W5: [2]}, {ESTOP: [B2]}]
+  - [{NODE: [SENSE, GND]}, {W5: [3, 4]}, {ESTOP: [A1, A2]}]
+  - [{FUSE: [F1 3A]}, {W6: [1]}, {J1PWR: [V+]}]
+  - [{GND: [J1]}, {W6: [2]}, {J1PWR: [GND]}]
+  - [{FUSE: [F2 3A]}, {W7: [1]}, {ARM: [24V_J2]}]
+  - [{GND: [J2]}, {W7: [2]}, {ARM: [GND_J2]}]
+  - [{FUSE: [F3 5A]}, {W8: [1]}, {ARM: [24V_TRUNK]}]
+  - [{GND: [TRUNK]}, {W8: [2]}, {ARM: [GND_TRUNK]}]
+  - [{FUSE: [F4 2A]}, {W9: [1]}, {ARM: [24V_LOCK]}]
+  - [{NODE: [LOCK2-, LOCK3-]}, {W9: [2, 3]}, {ARM: [LOCK2-, LOCK3-]}]
+  - [{NODE: [6V_SERVO, SERVO_GND, PWM]}, {W15: [1, 2, 3]}, {ARM: [6V_SERVO, SERVO_GND, PWM]}]
+  - [{FUSE: [F5 3A]}, {W10: [1]}, {NODE: [24V_L]}]
+  - [{GND: [NODE]}, {W10: [2]}, {NODE: [GND]}]
+  - [{FUSE: [F4 2A]}, {W10: [3]}, {NODE: [VMOT]}]
+  - [{K1: [A2]}, {W10: [4]}, {NODE: [COIL-]}]
+  - [{USBCAN: [1, 2, 3]}, {W11: [1, 2, 3]}, {NODE: [CAN_H, CAN_L, GND]}]
+  - [{NODE: [CAN_H, CAN_L]}, {W12: [1, 2]}, {J1SIG: [CAN_H, CAN_L]}]
+  - [{GND: [CAN shield]}, {W12: [s]}]
+  - [{HALL1: [1, 2, 3]}, {W13: [1, 2, 3]}, {J1SIG: [EVCC, EGND, IN_1]}]

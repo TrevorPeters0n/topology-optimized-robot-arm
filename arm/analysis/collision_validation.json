@@ -1,0 +1,8 @@
+{
+ "poses": 1500,
+ "both_free": 1350,
+ "false_alarm": 31,
+ "missed": 0,
+ "both_hit": 119,
+ "missed_poses": []
+}

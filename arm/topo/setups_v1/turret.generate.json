@@ -1,0 +1,411 @@
+{
+ "format": "topopt-generate-1",
+ "voxel_size_mm": 1.0,
+ "margin_mm": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  2
+ ],
+ "material": {
+  "name": "ABS (FDM)",
+  "E_MPa": 2100.0,
+  "nu": 0.35,
+  "yield_MPa": 33.0,
+  "density_g_cm3": 1.04,
+  "yield_across_layers_MPa": 24.0,
+  "interlayer_shear_MPa": 0,
+  "print_wall_mm": 1.6,
+  "print_infill": 1.0
+ },
+ "export_upsample": 2,
+ "smooth_iters": 8,
+ "features": [
+  {
+   "name": "spindle boss",
+   "kind": "tube",
+   "pos_mm": [
+    0,
+    0,
+    110
+   ],
+   "end_mm": [
+    0,
+    0,
+    124
+   ],
+   "boss_mm": 56,
+   "hole_mm": 18,
+   "keep_clear": true
+  },
+  {
+   "name": "ring pulley plate",
+   "kind": "tube",
+   "pos_mm": [
+    0,
+    0,
+    110
+   ],
+   "end_mm": [
+    0,
+    0,
+    118
+   ],
+   "boss_mm": 92,
+   "hole_mm": 18,
+   "keep_clear": true
+  },
+  {
+   "name": "EG23 pad",
+   "kind": "pad",
+   "pos_mm": [
+    0,
+    41,
+    210.0
+   ],
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "angle_deg": 0,
+   "size_a_mm": 64,
+   "size_b_mm": 64,
+   "height_mm": 10,
+   "keep_clear": true
+  }
+ ],
+ "keep_outs": [
+  {
+   "name": "EG23 pilot",
+   "kind": "cylinder",
+   "pos_mm": [
+    0,
+    41,
+    210.0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "angle_deg": 0,
+   "size_a_mm": 40.4,
+   "size_b_mm": 40.4,
+   "size_c_mm": 12
+  },
+  {
+   "name": "spindle bolt access",
+   "kind": "cylinder",
+   "pos_mm": [
+    0,
+    0,
+    151.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "angle_deg": 0,
+   "size_a_mm": 41,
+   "size_b_mm": 41,
+   "size_c_mm": 55
+  }
+ ],
+ "load_cases": [
+  {
+   "name": "Static, arm horizontal",
+   "weight": 1.0,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "Max My",
+   "weight": 0.6,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "Max Mx",
+   "weight": 0.6,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "Max Mz",
+   "weight": 0.6,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "Max Fz",
+   "weight": 0.6,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "Max Fy",
+   "weight": 0.6,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "Power loss, J2 lock impact",
+   "weight": 0.2,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "loads": [
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 0,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 0,
+   "force_N": [
+    0.0,
+    0.0,
+    -56.327
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 0,
+   "torque_Nmm": [
+    1362.4,
+    14322.0,
+    0.0
+   ]
+  },
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 1,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 1,
+   "force_N": [
+    -5.186,
+    -1.43,
+    -58.42
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 1,
+   "torque_Nmm": [
+    1559.1,
+    -16118.3,
+    479.2
+   ]
+  },
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 2,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 2,
+   "force_N": [
+    0.536,
+    -3.912,
+    -53.603
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 2,
+   "torque_Nmm": [
+    2919.3,
+    -6639.4,
+    892.3
+   ]
+  },
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 3,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 3,
+   "force_N": [
+    -2.323,
+    3.892,
+    -52.816
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 3,
+   "torque_Nmm": [
+    588.4,
+    -12412.9,
+    -1760.0
+   ]
+  },
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 4,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 4,
+   "force_N": [
+    2.224,
+    3.802,
+    -59.837
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 4,
+   "torque_Nmm": [
+    2136.4,
+    14435.9,
+    1756.0
+   ]
+  },
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 5,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 5,
+   "force_N": [
+    0.146,
+    4.271,
+    -53.247
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 5,
+   "torque_Nmm": [
+    -294.4,
+    -8556.1,
+    -1250.7
+   ]
+  },
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 6,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 6,
+   "force_N": [
+    1.44,
+    0.0,
+    -124.454
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 6,
+   "torque_Nmm": [
+    2629.2,
+    46317.6,
+    -26.8
+   ]
+  }
+ ],
+ "settings": {
+  "formulation": "min_compliance",
+  "volfrac": 0.2,
+  "safety_factor": 0.0,
+  "min_thickness_mm": 3.0,
+  "overhang_dir": -1,
+  "max_iter": 250,
+  "coarse_to_fine": true
+ }
+}

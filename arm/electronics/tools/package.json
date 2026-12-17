@@ -1,0 +1,1 @@
+{"name": "harness-renderer", "private": true, "description": "Graphviz (WebAssembly) for WireViz when dot is not installed", "dependencies": {"@viz-js/viz": "^3.0.0"}}

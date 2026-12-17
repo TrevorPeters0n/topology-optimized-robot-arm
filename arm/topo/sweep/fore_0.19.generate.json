@@ -1,0 +1,734 @@
+{
+ "format": "topopt-generate-1",
+ "voxel_size_mm": 1.5,
+ "margin_mm": [
+  0,
+  0,
+  0,
+  0,
+  11,
+  11
+ ],
+ "material": {
+  "name": "ABS (FDM)",
+  "E_MPa": 2100.0,
+  "nu": 0.35,
+  "yield_MPa": 33.0,
+  "density_g_cm3": 1.04,
+  "yield_across_layers_MPa": 24.0,
+  "interlayer_shear_MPa": 0,
+  "print_wall_mm": 1.6,
+  "print_infill": 1.0
+ },
+ "export_upsample": 2,
+ "smooth_iters": 8,
+ "features": [
+  {
+   "name": "J3 hub (coupling)",
+   "kind": "tube",
+   "pos_mm": [
+    0,
+    34,
+    0
+   ],
+   "end_mm": [
+    0,
+    46,
+    0
+   ],
+   "boss_mm": 34,
+   "hole_mm": 15.5,
+   "keep_clear": true
+  },
+  {
+   "name": "J3 hub rim",
+   "kind": "tube",
+   "pos_mm": [
+    0,
+    24,
+    0
+   ],
+   "end_mm": [
+    0,
+    46,
+    0
+   ],
+   "boss_mm": 50,
+   "hole_mm": 31.8,
+   "keep_clear": false
+  },
+  {
+   "name": "J4 motor web",
+   "kind": "block",
+   "pos_mm": [
+    67.70828775431195,
+    -31.5,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "angle_deg": 0,
+   "size_a_mm": 52,
+   "size_b_mm": 48,
+   "height_mm": 5
+  },
+  {
+   "name": "6806 seat",
+   "kind": "tube",
+   "pos_mm": [
+    180.0,
+    -34,
+    0
+   ],
+   "end_mm": [
+    180.0,
+    -24,
+    0
+   ],
+   "boss_mm": 54,
+   "hole_mm": 42.0,
+   "keep_clear": false
+  },
+  {
+   "name": "608 seat",
+   "kind": "tube",
+   "pos_mm": [
+    180.0,
+    24,
+    0
+   ],
+   "end_mm": [
+    180.0,
+    34,
+    0
+   ],
+   "boss_mm": 36,
+   "hole_mm": 22.0,
+   "keep_clear": false
+  },
+  {
+   "name": "J4 sensor pad",
+   "kind": "block",
+   "pos_mm": [
+    143.0,
+    -30,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "angle_deg": 0,
+   "size_a_mm": 14,
+   "size_b_mm": 14,
+   "height_mm": 8
+  }
+ ],
+ "keep_outs": [
+  {
+   "name": "coupling access",
+   "kind": "cylinder",
+   "pos_mm": [
+    0,
+    -0.5,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "angle_deg": 0,
+   "size_a_mm": 31.8,
+   "size_b_mm": 31.8,
+   "size_c_mm": 69
+  },
+  {
+   "name": "J4 motor",
+   "kind": "box",
+   "pos_mm": [
+    67.70828775431195,
+    9,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "angle_deg": 0,
+   "size_a_mm": 46.8,
+   "size_b_mm": 43.6,
+   "size_c_mm": 76
+  },
+  {
+   "name": "J4 motor pilot",
+   "kind": "cylinder",
+   "pos_mm": [
+    67.70828775431195,
+    -32,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "angle_deg": 0,
+   "size_a_mm": 25,
+   "size_b_mm": 25,
+   "size_c_mm": 8
+  },
+  {
+   "name": "wrist sweep",
+   "kind": "cylinder",
+   "pos_mm": [
+    180.0,
+    0,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "angle_deg": 0,
+   "size_a_mm": 153.0,
+   "size_b_mm": 153.0,
+   "size_c_mm": 47.2
+  },
+  {
+   "name": "6806 bore",
+   "kind": "cylinder",
+   "pos_mm": [
+    180.0,
+    -30,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "angle_deg": 0,
+   "size_a_mm": 36,
+   "size_b_mm": 36,
+   "size_c_mm": 12
+  },
+  {
+   "name": "608 bore",
+   "kind": "cylinder",
+   "pos_mm": [
+    180.0,
+    30,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "angle_deg": 0,
+   "size_a_mm": 14,
+   "size_b_mm": 14,
+   "size_c_mm": 14
+  }
+ ],
+ "load_cases": [
+  {
+   "name": "Static, arm horizontal",
+   "weight": 0.002063,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "Max bearing -Y Fz",
+   "weight": 0.002077,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "Max bearing +Y Fz",
+   "weight": 0.002143,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "Max bearing -Y Fx",
+   "weight": 0.001918,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "Max bearing +Y Fx",
+   "weight": 0.002063,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "Max motor web Fz",
+   "weight": 0.002154,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "Power loss, J3 lock impact",
+   "weight": 0.001188,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "name": "Payload only (1 kg)",
+   "weight": 1.0,
+   "enabled": true,
+   "g_load": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "loads": [
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 0,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 0,
+   "force_N": [
+    75.861,
+    0.0,
+    6.017
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 0,
+   "torque_Nmm": [
+    -227.3,
+    166.1,
+    751.0
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 3,
+   "load_case": 0,
+   "force_N": [
+    -89.417,
+    0.0,
+    -19.994
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 4,
+   "load_case": 0,
+   "force_N": [
+    13.556,
+    0.0,
+    -5.68
+   ]
+  },
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 1,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 1,
+   "force_N": [
+    75.063,
+    0.185,
+    -7.387
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 1,
+   "torque_Nmm": [
+    246.3,
+    -190.3,
+    774.0
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 3,
+   "load_case": 1,
+   "force_N": [
+    -88.861,
+    0.788,
+    22.851
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 4,
+   "load_case": 1,
+   "force_N": [
+    12.208,
+    0.0,
+    6.155
+   ]
+  },
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 2,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 2,
+   "force_N": [
+    77.303,
+    -0.308,
+    -10.148
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 2,
+   "torque_Nmm": [
+    -67.3,
+    -93.2,
+    709.5
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 3,
+   "load_case": 2,
+   "force_N": [
+    -86.027,
+    -2.339,
+    1.899
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 4,
+   "load_case": 2,
+   "force_N": [
+    14.696,
+    0.0,
+    -12.94
+   ]
+  },
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 3,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 3,
+   "force_N": [
+    71.681,
+    -0.338,
+    -1.682
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 3,
+   "torque_Nmm": [
+    16.8,
+    -27.0,
+    871.4
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 3,
+   "load_case": 3,
+   "force_N": [
+    -100.924,
+    -2.829,
+    2.422
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 4,
+   "load_case": 3,
+   "force_N": [
+    11.819,
+    0.0,
+    0.483
+   ]
+  },
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 4,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 4,
+   "force_N": [
+    80.376,
+    -0.303,
+    1.525
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 4,
+   "torque_Nmm": [
+    -8.6,
+    21.8,
+    621.0
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 3,
+   "load_case": 4,
+   "force_N": [
+    -85.072,
+    -2.735,
+    -1.992
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 4,
+   "load_case": 4,
+   "force_N": [
+    26.799,
+    0.0,
+    0.25
+   ]
+  },
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 5,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 5,
+   "force_N": [
+    79.244,
+    -0.151,
+    13.481
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 5,
+   "torque_Nmm": [
+    -17.9,
+    168.4,
+    653.6
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 3,
+   "load_case": 5,
+   "force_N": [
+    -82.828,
+    -0.808,
+    -7.58
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 4,
+   "load_case": 5,
+   "force_N": [
+    19.072,
+    0.0,
+    8.143
+   ]
+  },
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 6,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 6,
+   "force_N": [
+    75.861,
+    0.0,
+    42.597
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 6,
+   "torque_Nmm": [
+    -731.9,
+    811.9,
+    751.0
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 3,
+   "load_case": 6,
+   "force_N": [
+    -88.803,
+    0.0,
+    -93.363
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 4,
+   "load_case": 6,
+   "force_N": [
+    14.168,
+    0.0,
+    -23.806
+   ]
+  },
+  {
+   "kind": "support",
+   "feature": 0,
+   "load_case": 7,
+   "fix": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 2,
+   "load_case": 7,
+   "force_N": [
+    0.0,
+    0.0,
+    9.934
+   ]
+  },
+  {
+   "kind": "torque",
+   "feature": 2,
+   "load_case": 7,
+   "torque_Nmm": [
+    -98.3,
+    159.4,
+    0.0
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 3,
+   "load_case": 7,
+   "force_N": [
+    0.0,
+    0.0,
+    -16.612
+   ]
+  },
+  {
+   "kind": "force",
+   "feature": 4,
+   "load_case": 7,
+   "force_N": [
+    0.0,
+    0.0,
+    -3.128
+   ]
+  }
+ ],
+ "settings": {
+  "formulation": "min_compliance",
+  "volfrac": 0.19,
+  "safety_factor": 0.0,
+  "min_thickness_mm": 4.5,
+  "overhang_dir": -1,
+  "max_iter": 250,
+  "coarse_to_fine": true
+ }
+}

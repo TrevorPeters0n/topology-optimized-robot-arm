@@ -1,0 +1,148 @@
+WARNING: The clear zone of 'J3 hub rim' cuts through 'J3 hub (coupling)'. A hole's bolt path (or the space in front of a pad) is kept empty, so it cuts through this feature.
+NOTE: Keep-out 'J4 motor pilot' makes an opening in 'J4 motor web'. Keep-outs win over features, so the plate gets an opening there (e.g. for a motor's shaft).
+Generate: 6 features, 6 keep-outs; envelope voxels: 237040 design + 16736 feature voxels of 1.5 mm
+Grid 160 x 64 x 64 voxels of 1.5 mm (655360 elements, 2040675 dofs)
+Material ABS (FDM): E = 2100 MPa, nu = 0.35
+Volume fraction limit 0.300, filter radius 4.5 mm, optimizer MMA (GPU), device NVIDIA GeForce RTX 3050 6GB Laptop GPU
+Multigrid levels: 6
+GPU memory: 201.8 MB in solver buffers (peak 201.8 MB); device total 6144 MB, in use by all processes 1228 MB
+ iter     obj [N mm]   volume   change      p   beta  PCG its time [s]
+    1   2.034085e+00   0.2873   0.1949   1.00    0.0      424    2.028
+    2   1.765372e+00   0.2880   0.1498   1.00    0.0      366    1.640
+    3   1.618264e+00   0.2929   0.1334   1.00    0.0      334    1.480
+    4   1.521112e+00   0.2948   0.1251   1.00    0.0      335    1.429
+    5   1.449300e+00   0.2961   0.1165   1.00    0.0      325    1.412
+    6   1.632568e+00   0.2974   0.1041   1.25    0.0      347    1.489
+    7   1.572648e+00   0.2976   0.0959   1.25    0.0      318    1.383
+    8   1.531443e+00   0.2985   0.0813   1.25    0.0      300    1.287
+    9   1.504658e+00   0.2991   0.0685   1.25    0.0      298    1.244
+   10   1.486240e+00   0.2993   0.0608   1.25    0.0      294    1.246
+   11   1.681791e+00   0.2995   0.0914   1.50    0.0      404    1.741
+   12   1.649829e+00   0.2988   0.0973   1.50    0.0      381    1.588
+   13   1.623620e+00   0.2992   0.0821   1.50    0.0      360    1.502
+   14   1.605222e+00   0.2995   0.0793   1.50    0.0      342    1.462
+   15   1.590862e+00   0.2996   0.0746   1.50    0.0      338    1.447
+   16   1.751915e+00   0.2997   0.1452   1.75    0.0      449    1.919
+   17   1.715769e+00   0.2990   0.1084   1.75    0.0      431    1.787
+   18   1.690665e+00   0.2995   0.0885   1.75    0.0      387    1.593
+   19   1.675518e+00   0.2996   0.0844   1.75    0.0      375    1.554
+   20   1.663781e+00   0.2997   0.0834   1.75    0.0      360    1.499
+   21   1.784894e+00   0.2998   0.1459   2.00    0.0      449    1.846
+   22   1.757391e+00   0.2995   0.0883   2.00    0.0      456    1.848
+   23   1.741451e+00   0.2996   0.1048   2.00    0.0      397    1.643
+   24   1.730138e+00   0.2997   0.0594   2.00    0.0      396    1.645
+   25   1.721483e+00   0.2998   0.0547   2.00    0.0      381    1.575
+   26   1.820485e+00   0.2998   0.0893   2.25    0.0      562    2.254
+   27   1.802274e+00   0.2998   0.0530   2.25    0.0      497    2.027
+   28   1.795036e+00   0.2999   0.0602   2.25    0.0      454    1.827
+   29   1.790117e+00   0.2999   0.0401   2.25    0.0      369    1.519
+   30   1.786336e+00   0.2999   0.0434   2.25    0.0      327    1.363
+   31   1.878188e+00   0.2999   0.0810   2.50    0.0      596    2.471
+   32   1.864997e+00   0.2999   0.0565   2.50    0.0      505    2.096
+   33   1.860066e+00   0.2999   0.0569   2.50    0.0      453    1.863
+   34   1.856232e+00   0.2999   0.0436   2.50    0.0      485    1.990
+   35   1.853295e+00   0.2999   0.0569   2.50    0.0      483    1.995
+   36   1.938968e+00   0.3000   0.0854   2.75    0.0      624    2.490
+   37   1.928408e+00   0.2999   0.0820   2.75    0.0      517    2.115
+   38   1.924852e+00   0.2999   0.0698   2.75    0.0      519    2.077
+   39   1.921688e+00   0.2999   0.0806   2.75    0.0      481    1.961
+   40   1.918792e+00   0.3000   0.0829   2.75    0.0      495    2.072
+   41   1.959136e+00   0.2995   0.1744   3.00    1.0      614    3.338
+   42   1.939098e+00   0.3020   0.1979   3.00    1.0      604    2.369
+   43   1.932910e+00   0.3061   0.1979   3.00    1.0      606    2.386
+   44   1.909404e+00   0.3103   0.2039   3.00    1.0      561    2.220
+   45   1.913607e+00   0.3133   0.2039   3.00    1.0      584    2.322
+   46   1.876330e+00   0.3170   0.2032   3.00    1.0      523    2.092
+   47   1.906994e+00   0.3166   0.2042   3.00    1.0      541    2.160
+   48   1.862779e+00   0.3193   0.1809   3.00    1.0      523    2.096
+   49   1.891454e+00   0.3187   0.1905   3.00    1.0      523    2.104
+   50   1.862779e+00   0.3203   0.1647   3.00    1.0      516    2.056
+   51   1.878941e+00   0.3200   0.1717   3.00    1.0      518    2.068
+   52   1.869036e+00   0.3211   0.1730   3.00    1.0      479    1.929
+   53   1.878560e+00   0.3209   0.1870   3.00    1.0      500    2.027
+   54   1.871680e+00   0.3216   0.1587   3.00    1.0      512    2.047
+   55   1.871680e+00   0.3220   0.1538   3.00    1.0      474    1.908
+   56   1.773742e+00   0.3243   0.1589   3.00    2.0      558    2.218
+   57   1.776118e+00   0.3245   0.1353   3.00    2.0      484    1.963
+   58   1.770737e+00   0.3252   0.1371   3.00    2.0      486    1.984
+   59   1.774205e+00   0.3252   0.1576   3.00    2.0      474    1.906
+   60   1.772111e+00   0.3256   0.1224   3.00    2.0      491    1.971
+   61   1.776538e+00   0.3257   0.1394   3.00    2.0      436    1.766
+   62   1.772198e+00   0.3262   0.1255   3.00    2.0      454    1.831
+   63   1.773356e+00   0.3264   0.1291   3.00    2.0      424    1.725
+   64   1.577381e+00   0.3318   0.1595   3.00    4.0      570    2.292
+   65   1.583927e+00   0.3315   0.1964   3.00    4.0      446    1.806
+   66   1.569222e+00   0.3329   0.1736   3.00    4.0      450    1.837
+   67   1.576303e+00   0.3328   0.1958   3.00    4.0      441    1.835
+   68   1.575732e+00   0.3331   0.1979   3.00    4.0      444    1.843
+   69   1.576813e+00   0.3334   0.1897   3.00    4.0      446    1.864
+   70   1.574791e+00   0.3338   0.1781   3.00    4.0      433    1.773
+   71   1.576204e+00   0.3340   0.2018   3.00    4.0      400    1.640
+   72   1.415793e+00   0.3395   0.2970   3.00    8.0      746    2.977
+   73   1.420098e+00   0.3395   0.3695   3.00    8.0      641    2.583
+   74   1.409208e+00   0.3415   0.3252   3.00    8.0      644    2.553
+   75   1.415795e+00   0.3414   0.3309   3.00    8.0      648    2.566
+   76   1.413396e+00   0.3424   0.3653   3.00    8.0      647    2.546
+   77   1.414492e+00   0.3431   0.3761   3.00    8.0      643    2.528
+   78   1.413588e+00   0.3438   0.2949   3.00    8.0      600    2.403
+   79   1.414248e+00   0.3442   0.3280   3.00    8.0      626    2.489
+   80   1.350822e+00   0.3466   0.6168   3.00   16.0      685    2.705
+Stopped: maximum iteration count
+Floating material: 0 voxels removed in 0 iterations
+Final design: weighted compliance 1.357741e+00 N mm, volume fraction 0.3462, grayness (mean 4 rho (1-rho)) 4.60 %
+Minimum member thickness constraint: g = 1.375e-06, limit 1.00e-06 (NOT met: parts of the design are thinner than the minimum)
+  load case 'Static, arm horizontal': compliance 4.178103e+00 N mm, PCG 75 its, true rel. residual 2.4e-06
+  load case 'Max bearing -Y Fz': compliance 4.855886e+00 N mm, PCG 75 its, true rel. residual 2.6e-06
+  load case 'Max bearing +Y Fz': compliance 3.254314e+00 N mm, PCG 70 its, true rel. residual 3.0e-06
+  load case 'Max bearing -Y Fx': compliance 2.946071e+00 N mm, PCG 74 its, true rel. residual 2.5e-06
+  load case 'Max bearing +Y Fx': compliance 2.190897e+00 N mm, PCG 70 its, true rel. residual 2.9e-06
+  load case 'Max motor web Fz': compliance 2.335271e+00 N mm, PCG 74 its, true rel. residual 2.5e-06
+  load case 'Power loss, J3 lock impact': compliance 4.893471e+01 N mm, PCG 92 its, true rel. residual 2.7e-06
+  load case 'Payload only (1 kg)': compliance 1.258727e+00 N mm, PCG 87 its, true rel. residual 2.9e-06
+Total time 158.6 s for 80 iterations (1.983 s / iteration)
+GPU memory: 202.8 MB in solver buffers (peak 202.8 MB); device total 6144 MB, in use by all processes 1246 MB
+Optimized field, all-or-nothing voxel model (von Mises at voxel centres, density >= 0.5; peaks at curved or stepped surfaces are unreliable here):
+  load case             compl. [N mm] max vM [MPa]  p99.9 [MPa]  safety f. max |u| [mm]
+  Static, arm horizontal    4.17810e+00        1.866        1.101      17.69       0.1311
+  Max bearing -Y Fz       4.85589e+00        2.099        1.234      15.72       0.1491
+  Max bearing +Y Fz       3.25431e+00        1.197       0.7349      27.57       0.1326
+  Max bearing -Y Fx       2.94607e+00       0.8288       0.6496      39.82       0.2247
+  Max bearing +Y Fx       2.19090e+00       0.8896       0.5824      37.09       0.1271
+  Max motor web Fz        2.33527e+00         1.09       0.5663      30.28      0.07643
+  Power loss, J3 lock impact    4.89347e+01        7.819        4.715       4.22       0.5602
+  Payload only (1 kg)     1.25873e+00        1.214       0.7372      27.17      0.09139
+  Lowest safety factor 4.22 (limit 2.00, yield 33 MPa).
+  Material volume 2.9652e+05 mm^3, mass 308.4 g
+Export: dropped 0 sub-voxel piece(s) not attached to the part (0 mm^3); WARNING: the part has more than one sizeable piece
+Wall thickness of the export: 1.353 % of the generated surface under 4.5 mm, 0.284 % under 3.75 mm (one export step less); feature walls under 4.5 mm: 73.86 mm^2
+Final part (generated part, exact feature surfaces; partial-volume voxels at 1.5 mm; 33.0 s):
+  surface: 1392376 triangles, watertight, enclosed volume 2.9963e+05 mm^3 (+1.05 % vs the optimized field), mass 311.6 g
+  printed with 1.6 mm walls and 100 % infill: about 312 g (solid 312 g; 55 % of the volume is deeper than the walls)
+  (printed-mass estimate: sample 0.533 mm, 2.0 s)
+  Print orientation (surface facing down > 45 deg needs support; up = build direction), with the safety factor of the part printed that way:
+    +Y         8.5 % of the surface needs support (  7579 mm^2),  7124 mm^2 flat on the plate,  80.9 mm tall, SF  8.50 (layer bond sheared, 'Power loss, J3 lock impact')
+    +X         8.2 % of the surface needs support (  7268 mm^2),  1029 mm^2 flat on the plate, 233.8 mm tall, SF  7.99 (layer bond sheared, 'Power loss, J3 lock impact')
+    -X         9.1 % of the surface needs support (  8078 mm^2),   100 mm^2 flat on the plate, 233.8 mm tall, SF  7.99 (layer bond sheared, 'Power loss, J3 lock impact')
+    most support: +Z, 16.1 %; weakest of these: +X-Z, SF 7.64
+  Any angle (1740 directions, 32 checked exactly, 11.7 s):
+    easiest to print: up = (0.88, -0.48, 0.01) (the side facing (-0.88, 0.48, -0.01) goes on the plate): 7.4 % needs support, 32 mm^2 flat on the plate, 242.0 mm tall, SF 9.30 (layer bond sheared, 'Power loss, J3 lock impact'): predicted to break at about 9.30 x the loads
+    strongest:        up = (0.64, 0.67, 0.39) (the side facing (-0.64, -0.67, -0.39) goes on the plate): 9.7 % needs support, 26 mm^2 flat on the plate, 176.5 mm tall, SF 11.49 (in the layers, 'Power loss, J3 lock impact'): predicted to break at about 11.49 x the loads
+  load case             compl. [N mm] (vs field) peak vM [MPa] safety f.   at x, y, z [mm]            incl. supp. *   at x, y, z [mm]           
+  Static, arm horizontal    3.86400e+00     -7.52%        0.7144     46.19   (151.74, -26.12, -30.58)           3.368   ( 15.16,  44.25,  -4.79)
+  Max bearing -Y Fz       4.48916e+00     -7.55%        0.8093     40.78   (154.68, -27.67,  30.00)           3.797   ( 15.17,  44.25,   4.77)
+  Max bearing +Y Fz       2.93985e+00     -9.66%        0.8585     38.44   (100.73,  29.04,  25.37)           2.201   ( 15.17,  44.25,   4.77)
+  Max bearing -Y Fx       2.65439e+00     -9.90%        0.7306     45.17   (156.01, -30.91,  29.81)           1.316   (  9.72,  44.25,  12.60)
+  Max bearing +Y Fx       1.94577e+00    -11.19%         0.682     48.39   (102.29,  27.55, -23.30)           0.682   (102.29,  27.55, -23.30)
+  Max motor web Fz        2.11701e+00     -9.35%        0.8577     38.48   (102.29,  27.55, -23.30)           1.262   ( 16.63,  46.38,   6.65)
+  Power loss, J3 lock impact    4.54523e+01     -7.12%         2.873     11.49   ( 16.74,  46.46, -12.75)           14.08   ( 15.16,  44.25,  -4.79)
+  Payload only (1 kg)     1.16750e+00     -7.25%        0.4503     73.29   ( 16.75,  46.46,  12.75)           2.172   ( 15.17,  44.25,   4.77)
+  Surface stress is read slightly low on curved features: about -11 % / -7 % / -3 % for a hole 12 / 16 / 24 voxels across.
+  * The peak including the voxels next to supports and loads: a rigidly held or concentrated-load surface is a
+    singularity of the model (it grows as voxels shrink), not a material stress; the safety factor leaves it out.
+    A real bolt or pin there needs its own check (bearing, clamping).
+  Lowest safety factor of the final part printed (0.88, -0.48, 0.01), layer-aware (along the layers only, as in the table: 11.49) 9.30 (limit 2.00).
+  EXPECTED LIMIT: about 9.30 x the design loads (load case 'Power loss, J3 lock impact': 75 N = 7.6 kg, so about 694 N = 70.7 kg).
+  It BREAKS first (layer bond sheared), near 'J3 hub rim', at (19.7, 46.4, 3.7) mm.
+  Buckling was not checked.
+  The strength values are typical for the material, not measured for your printer and filament.
+Wrote arm\topo\sweep\fore_0.3/{density.bin, design.bin, result.bin, history.csv, summary.json}

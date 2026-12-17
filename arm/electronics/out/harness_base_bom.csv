@@ -1,0 +1,25 @@
+description,qty,unit,designators,pn,manufacturer,mpn,supplier,spn,key,id
+"Cable, 300 V mains wire, 3 x 18 AWG",0.2,m,['W1'],None,None,None,None,None,"('Cable, 300 V mains wire, 3 x 18 AWG', 'm', '', '', '', '', '')",1
+"Cable, 4-core, 4 x 22 AWG",0.8,m,['W5'],None,None,None,None,None,"('Cable, 4-core, 4 x 22 AWG', 'm', '', '', '', '', '')",2
+"Cable, bond wire, 1 x 18 AWG",0.1,m,['W14'],None,None,None,None,None,"('Cable, bond wire, 1 x 18 AWG', 'm', '', '', '', '', '')",3
+"Cable, hook-up wire, 3 x 22 AWG",0.3,m,['W9'],None,None,None,None,None,"('Cable, hook-up wire, 3 x 22 AWG', 'm', '', '', '', '', '')",4
+"Cable, hook-up wire, 4 x 22 AWG",0.3,m,['W10'],None,None,None,None,None,"('Cable, hook-up wire, 4 x 22 AWG', 'm', '', '', '', '', '')",5
+"Cable, ribbon, 3 x 26 AWG",0.2,m,['W13'],None,None,None,None,None,"('Cable, ribbon, 3 x 26 AWG', 'm', '', '', '', '', '')",6
+"Cable, shielded twisted pair, 2 x 24 AWG shielded",0.5,m,['W12'],None,None,None,None,None,"('Cable, shielded twisted pair, 2 x 24 AWG shielded', 'm', '', '', '', '', '')",7
+"Cable, shielded twisted pair, 3 x 24 AWG shielded",0.2,m,['W11'],None,None,None,None,None,"('Cable, shielded twisted pair, 3 x 24 AWG shielded', 'm', '', '', '', '', '')",8
+"Cable, silicone, 1 x 18 AWG",0.5,m,"['W3', 'W4']",None,None,None,None,None,"('Cable, silicone, 1 x 18 AWG', 'm', '', '', '', '', '')",9
+"Cable, silicone, 2 x 18 AWG",0.6,m,"['W2', 'W8']",None,None,None,None,None,"('Cable, silicone, 2 x 18 AWG', 'm', '', '', '', '', '')",10
+"Cable, silicone, 2 x 20 AWG",0.8,m,"['W6', 'W7']",None,None,None,None,None,"('Cable, silicone, 2 x 20 AWG', 'm', '', '', '', '', '')",11
+"Cable, silicone, 3 x 20 AWG",0.3,m,['W15'],None,None,None,None,None,"('Cable, silicone, 3 x 20 AWG', 'm', '', '', '', '', '')",12
+"Connector, A3144 hall sensor J1, 3 pins",['HALL1'],None,None,None,None,None,"('Connector, A3144 hall sensor J1, 3 pins', '', '', '', '', '', '')",1,13
+"Connector, ATO blade block 6-way, 7 pins",['FUSE'],None,None,None,None,None,"('Connector, ATO blade block 6-way, 7 pins', '', '', '', '', '', '')",1,14
+"Connector, Arm connector, GX20-10 panel, female, 10 pins",['ARM'],None,None,None,None,None,"('Connector, Arm connector, GX20-10 panel, female, 10 pins', '', '', '', '', '', '')",1,15
+"Connector, Base node ESP32 board, 12 pins",['NODE'],None,None,None,None,None,"('Connector, Base node ESP32 board, 12 pins', '', '', '', '', '', '')",1,16
+"Connector, CANable 2.0, 3 pins",['USBCAN'],None,None,None,None,None,"('Connector, CANable 2.0, 3 pins', '', '', '', '', '', '')",1,17
+"Connector, Ground bus bar, star point, 7 pins",['GND'],None,None,None,None,None,"('Connector, Ground bus bar, star point, 7 pins', '', '', '', '', '', '')",1,18
+"Connector, IEC C14 with switch, male, 3 pins",['INLET'],None,None,None,None,None,"('Connector, IEC C14 with switch, male, 3 pins', '', '', '', '', '', '')",1,19
+"Connector, LRS-200-24 terminals, female, 5 pins",['PSU'],None,None,None,None,None,"('Connector, LRS-200-24 terminals, female, 5 pins', '', '', '', '', '', '')",1,20
+"Connector, Mushroom 22 mm, 2 NC, latching, 4 pins",['ESTOP'],None,None,None,None,None,"('Connector, Mushroom 22 mm, 2 NC, latching, 4 pins', '', '', '', '', '', '')",1,21
+"Connector, Omron G2R-1A-E DC24, 4 pins",['K1'],None,None,None,None,None,"('Connector, Omron G2R-1A-E DC24, 4 pins', '', '', '', '', '', '')",1,22
+"Connector, SERVO42D J1 power terminal, 6 pins",['J1PWR'],None,None,None,None,None,"('Connector, SERVO42D J1 power terminal, 6 pins', '', '', '', '', '', '')",1,23
+"Connector, SERVO42D J1 signal terminal, 5 pins",['J1SIG'],None,None,None,None,None,"('Connector, SERVO42D J1 signal terminal, 5 pins', '', '', '', '', '', '')",1,24

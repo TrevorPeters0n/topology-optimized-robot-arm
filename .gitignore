@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# bulky optimizer fields (regenerable with arm/topo/run_topo.py)
+*.bin
+*.ppm
+node_modules/
+*.gcode
+arm/topo/smoke_test/
+arm/exports/_cache/
+arm/topo/runs/*/part.stl
+arm/topo/baseline/*.stl
+arm/topo/runs/*/part_print_*.stl
+arm/topo/sweep/*/
+dist/
+build/

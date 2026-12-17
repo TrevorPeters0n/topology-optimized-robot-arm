@@ -1,0 +1,542 @@
+[
+ {
+  "name": "base_body",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   190.0,
+   170.0,
+   94.4
+  ],
+  "printer": "P1S",
+  "volume_cm3": 520.0079112947011,
+  "support": "yes, belt window",
+  "overhang": 0.00875348465203564,
+  "walls": 4,
+  "infill": 30,
+  "note": "40 mm bench footprint bolts in the corners",
+  "watertight": true
+ },
+ {
+  "name": "base_deck",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   92.0,
+   138.0,
+   36.0
+  ],
+  "printer": "P1S",
+  "volume_cm3": 93.49937243360276,
+  "support": "no",
+  "overhang": 0.0041845831457554975,
+  "walls": 4,
+  "infill": 40,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "spindle",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   66.0,
+   66.0,
+   81.7
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 88.89848798117247,
+  "support": "no",
+  "overhang": 0.0,
+  "walls": 6,
+  "infill": 100,
+  "note": "print flange down",
+  "watertight": true
+ },
+ {
+  "name": "clamp_plate",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   50.0,
+   50.0,
+   9.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 13.179409202169982,
+  "support": "no",
+  "overhang": 0.03294881365711453,
+  "walls": 5,
+  "infill": 60,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "ring_pulley_160T",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   104.3,
+   104.3,
+   20.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 52.6086426425179,
+  "support": "no",
+  "overhang": 0.028613735172386974,
+  "walls": 4,
+  "infill": 50,
+  "note": "0.12 mm layers for clean teeth",
+  "watertight": true
+ },
+ {
+  "name": "j2_input_plate",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   123.2,
+   60.0,
+   6.0
+  ],
+  "printer": "P1S",
+  "volume_cm3": 35.95802453243222,
+  "support": "no",
+  "overhang": 0.0,
+  "walls": 4,
+  "infill": 40,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "j2_input_cap",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   109.1,
+   58.1,
+   40.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 50.171438522321694,
+  "support": "small, lock pocket",
+  "overhang": 0.06499003370502082,
+  "walls": 4,
+  "infill": 40,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "j3_input_plate",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   113.0,
+   61.0,
+   6.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 33.08006001745979,
+  "support": "no",
+  "overhang": 0.0077479652804869036,
+  "walls": 4,
+  "infill": 40,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "j3_input_cap",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   110.5,
+   61.0,
+   40.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 56.38608881502936,
+  "support": "small, lock pocket",
+  "overhang": 0.05983198463964123,
+  "walls": 4,
+  "infill": 40,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "lock_wheel",
+  "qty": 2,
+  "material": "ABS",
+  "size": [
+   49.5,
+   49.5,
+   8.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 5.6973796927575995,
+  "support": "no",
+  "overhang": 0.0,
+  "walls": 6,
+  "infill": 100,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "lock_spring",
+  "qty": 2,
+  "material": "TPU 95A",
+  "size": [
+   31.8,
+   31.8,
+   8.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 2.709450950990694,
+  "support": "no",
+  "overhang": 0.0,
+  "walls": 3,
+  "infill": 100,
+  "note": "sets the impact torque: test first",
+  "watertight": true
+ },
+ {
+  "name": "lock_hub_j2",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   26.0,
+   26.0,
+   8.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 2.224592252776282,
+  "support": "no",
+  "overhang": 0.014624562640615442,
+  "walls": 6,
+  "infill": 100,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "lock_hub_j3",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   26.0,
+   26.0,
+   8.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 2.459963925160839,
+  "support": "no",
+  "overhang": 0.017180779027860214,
+  "walls": 6,
+  "infill": 100,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "j4_pulley_128T",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   83.4,
+   83.4,
+   25.2
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 45.43995271986926,
+  "support": "yes, under the pulley",
+  "overhang": 0.04915863948563141,
+  "walls": 5,
+  "infill": 60,
+  "note": "0.12 mm layers",
+  "watertight": true
+ },
+ {
+  "name": "wrist_body",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   92.6,
+   44.0,
+   57.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 79.04899699391312,
+  "support": "yes",
+  "overhang": 0.07999809482541846,
+  "walls": 4,
+  "infill": 50,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "wrist_retainer",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   44.0,
+   44.0,
+   2.5
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 2.495707396292768,
+  "support": "no",
+  "overhang": 0.0,
+  "walls": 4,
+  "infill": 100,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "outer_spacer",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   36.9,
+   36.9,
+   10.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 2.139796365912943,
+  "support": "no",
+  "overhang": 0.0,
+  "walls": 4,
+  "infill": 100,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "roll_retainer",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   29.0,
+   29.0,
+   4.5
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 1.9368744125686443,
+  "support": "no",
+  "overhang": 0.039848037174777716,
+  "walls": 4,
+  "infill": 100,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "roll_hub_80T",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   53.4,
+   53.4,
+   36.7
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 24.95650648134779,
+  "support": "no",
+  "overhang": 0.03542546718979745,
+  "walls": 5,
+  "infill": 100,
+  "note": "0.12 mm layers",
+  "watertight": true
+ },
+ {
+  "name": "gripper_frame",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   64.5,
+   88.0,
+   57.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 57.35522246937027,
+  "support": "yes",
+  "overhang": 0.1252230492862628,
+  "walls": 4,
+  "infill": 50,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "pinion",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   20.0,
+   19.8,
+   7.5
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 1.756860726612096,
+  "support": "no",
+  "overhang": 0.013514534836207202,
+  "walls": 6,
+  "infill": 100,
+  "note": "or resin",
+  "watertight": true
+ },
+ {
+  "name": "jaw",
+  "qty": 2,
+  "material": "ABS",
+  "size": [
+   48.4,
+   42.0,
+   49.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 14.633664329150395,
+  "support": "yes, under the rod guides",
+  "overhang": 0.12343000278994552,
+  "walls": 4,
+  "infill": 100,
+  "note": "pads: 2 mm TPU or rubber",
+  "watertight": true
+ },
+ {
+  "name": "control_box_tray",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   244.0,
+   206.0,
+   62.0
+  ],
+  "printer": "P1S",
+  "volume_cm3": 317.5262071811896,
+  "support": "no",
+  "overhang": 0.22396503945811064,
+  "walls": 3,
+  "infill": 20,
+  "note": "PETG works too",
+  "watertight": true
+ },
+ {
+  "name": "control_box_lid",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   244.0,
+   206.0,
+   6.0
+  ],
+  "printer": "P1S",
+  "volume_cm3": 140.12381521911817,
+  "support": "no",
+  "overhang": 0.0,
+  "walls": 3,
+  "infill": 20,
+  "note": "print top face down",
+  "watertight": true
+ },
+ {
+  "name": "estop_pod",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   72.0,
+   72.0,
+   52.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 65.88002050014305,
+  "support": "no",
+  "overhang": 0.0015624910418626076,
+  "walls": 3,
+  "infill": 30,
+  "note": "yellow",
+  "watertight": true
+ },
+ {
+  "name": "estop_plate",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   65.0,
+   65.0,
+   3.0
+  ],
+  "printer": "Voron 0.2 or P1S",
+  "volume_cm3": 12.302860213880768,
+  "support": "no",
+  "overhang": 0.01036607176265766,
+  "walls": 3,
+  "infill": 40,
+  "note": "",
+  "watertight": true
+ },
+ {
+  "name": "turret",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   103.9,
+   96.2,
+   149.5
+  ],
+  "printer": "P1S",
+  "volume_cm3": 371.61703727767593,
+  "support": "yes",
+  "overhang": 0.10731384454173208,
+  "walls": 6,
+  "infill": 100,
+  "note": "topology-optimised, print solid",
+  "watertight": true
+ },
+ {
+  "name": "upper_a",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   90.9,
+   181.2,
+   26.0
+  ],
+  "printer": "P1S",
+  "volume_cm3": 181.1813807960772,
+  "support": "yes",
+  "overhang": 0.1569277650562957,
+  "walls": 6,
+  "infill": 100,
+  "note": "topology-optimised, print solid",
+  "watertight": true
+ },
+ {
+  "name": "upper_b",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   91.9,
+   187.1,
+   26.0
+  ],
+  "printer": "P1S",
+  "volume_cm3": 128.83551040569566,
+  "support": "yes",
+  "overhang": 0.19745766421581373,
+  "walls": 6,
+  "infill": 100,
+  "note": "topology-optimised, print solid",
+  "watertight": true
+ },
+ {
+  "name": "forearm",
+  "qty": 1,
+  "material": "ABS",
+  "size": [
+   75.9,
+   232.0,
+   80.0
+  ],
+  "printer": "P1S",
+  "volume_cm3": 158.67406959977427,
+  "support": "yes",
+  "overhang": 0.1413762625954503,
+  "walls": 6,
+  "infill": 100,
+  "note": "topology-optimised, print solid",
+  "watertight": true
+ }
+]

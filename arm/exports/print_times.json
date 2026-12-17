@@ -1,0 +1,152 @@
+{
+ "pinion": {
+  "time": "12m 24s",
+  "seconds": 744,
+  "grams": 1.69
+ },
+ "jaw": {
+  "time": "48m 23s",
+  "seconds": 2903,
+  "grams": 15.64
+ },
+ "base_body": {
+  "time": "13h 30m 32s",
+  "seconds": 48632,
+  "grams": 301.47
+ },
+ "base_deck": {
+  "time": "3h 2m 33s",
+  "seconds": 10953,
+  "grams": 57.55
+ },
+ "spindle": {
+  "time": "3h 42m 44s",
+  "seconds": 13364,
+  "grams": 87.22
+ },
+ "clamp_plate": {
+  "time": "40m 10s",
+  "seconds": 2410,
+  "grams": 10.96
+ },
+ "ring_pulley_160T": {
+  "time": "3h 59m 45s",
+  "seconds": 14385,
+  "grams": 38.55
+ },
+ "j2_input_plate": {
+  "time": "1h 13m 45s",
+  "seconds": 4425,
+  "grams": 22.91
+ },
+ "j2_input_cap": {
+  "time": "2h 24m 6s",
+  "seconds": 8646,
+  "grams": 41.02
+ },
+ "j3_input_plate": {
+  "time": "1h 12m 21s",
+  "seconds": 4341,
+  "grams": 21.62
+ },
+ "j3_input_cap": {
+  "time": "2h 33m 7s",
+  "seconds": 9187,
+  "grams": 44.82
+ },
+ "lock_wheel": {
+  "time": "24m 49s",
+  "seconds": 1489,
+  "grams": 5.42
+ },
+ "lock_spring": {
+  "time": "23m 11s",
+  "seconds": 1391,
+  "grams": 3.29
+ },
+ "lock_hub_j2": {
+  "time": "12m 44s",
+  "seconds": 764,
+  "grams": 2.21
+ },
+ "lock_hub_j3": {
+  "time": "13m 4s",
+  "seconds": 784,
+  "grams": 2.46
+ },
+ "j4_pulley_128T": {
+  "time": "4h 18m 6s",
+  "seconds": 15486,
+  "grams": 41.29
+ },
+ "wrist_body": {
+  "time": "3h 52m 27s",
+  "seconds": 13947,
+  "grams": 62.82
+ },
+ "wrist_retainer": {
+  "time": "13m 1s",
+  "seconds": 781,
+  "grams": 2.42
+ },
+ "outer_spacer": {
+  "time": "10m 25s",
+  "seconds": 625,
+  "grams": 2.05
+ },
+ "roll_retainer": {
+  "time": "12m 54s",
+  "seconds": 774,
+  "grams": 1.91
+ },
+ "roll_hub_80T": {
+  "time": "2h 0m 55s",
+  "seconds": 7255,
+  "grams": 24.76
+ },
+ "gripper_frame": {
+  "time": "3h 43m 19s",
+  "seconds": 13399,
+  "grams": 57.49
+ },
+ "control_box_tray": {
+  "time": "9h 49m 5s",
+  "seconds": 35345,
+  "grams": 247.49
+ },
+ "control_box_lid": {
+  "time": "2h 58m 29s",
+  "seconds": 10709,
+  "grams": 95.41
+ },
+ "estop_pod": {
+  "time": "1h 44m 16s",
+  "seconds": 6256,
+  "grams": 51.46
+ },
+ "estop_plate": {
+  "time": "28m 54s",
+  "seconds": 1734,
+  "grams": 9.42
+ },
+ "turret": {
+  "time": "15h 2m 34s",
+  "seconds": 54154,
+  "grams": 410.65
+ },
+ "upper_a": {
+  "time": "7h 39m 17s",
+  "seconds": 27557,
+  "grams": 196.43
+ },
+ "upper_b": {
+  "time": "7h 20m 39s",
+  "seconds": 26439,
+  "grams": 151.38
+ },
+ "forearm": {
+  "time": "11h 1m 29s",
+  "seconds": 39689,
+  "grams": 203.27
+ }
+}

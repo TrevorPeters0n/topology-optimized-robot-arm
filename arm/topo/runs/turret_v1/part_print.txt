@@ -1,0 +1,41 @@
+Print orientation for part.stl (Topology Optimizer)
+
+Printed as recommended (part_print_easiest.stl):
+  EXPECTED LIMIT: about 3.21 x the design loads (load case 'Power loss, J2 lock impact': 124 N = 12.7 kg, so about 399 N = 40.7 kg).
+  It BREAKS first (layer bond sheared), at (32.1, 1.5, 178.6) mm.
+  Buckling would only come at about 8.69 x, at (15.0, 14.0, 175.0) mm.
+  The strength values are typical for the material, not measured for your printer and filament.
+
+The files below are print-ready copies of the part, already turned the right way: the side
+that goes on the build plate is at the bottom (z = 0) and the layers build up along +Z.
+Import them as they are; do not let the slicer re-orient them.
+
+part_print_easiest.stl
+    Easiest to print that reaches the safety factor 2.00.
+    up was +Z, so the side facing (0.00, 0.00, -1.00) goes on the plate; 3.4 % of the surface needs support, 6349 mm^2 flat on the plate, 132.3 mm tall.
+    Safety factor 3.21 (layer bond sheared, load case 'Power loss, J2 lock impact'): the material breaks at about 3.21 x the design loads.
+    Limit printed this way: about 3.21 x the loads, by breaking.
+
+part_print_strongest.stl
+    Strongest orientation found (material strength).
+    up was +Y-Z, so the side facing (0.00, -0.71, 0.71) goes on the plate; 12.0 % of the surface needs support, 46 mm^2 flat on the plate, 100.1 mm tall.
+    Safety factor 3.57 (in the layers, load case 'Power loss, J2 lock impact'): the material breaks at about 3.57 x the design loads.
+    Limit printed this way: about 3.57 x the loads, by breaking.
+
+The safety factors assume solid material (100 % infill) and the material's strength along
+and across the layers as set in the app (typical values, not measured for your printer and
+filament). A printed test tells how close they come.
+
+OrcaSlicer
+1. Import the _print_ file (File > Import > Import 3MF/STL/STEP/SVG/OBJ/AMF...). Orca keeps
+   the file's orientation and drops the part onto the plate.
+2. Do not use Auto orient or Lay on face: both turn the part, and the strength above holds
+   only for the orientation in the file. Moving the part on the plate or turning it about
+   the vertical axis (Z) is fine.
+3. If the part rests on a point or an edge (a tilted orientation), turn on supports
+   (Support > Enable support, type tree(auto)) and a brim (Others > Brim type: Outer brim
+   only, width 5-8 mm) so it cannot tip over while printing.
+4. For a strength test, print solid: Strength > Sparse infill density 100 %. With less
+   infill the part is weaker than these numbers.
+5. Slice and check the layer preview: the layers should stack along the direction shown
+   in the app's 'Print' view.

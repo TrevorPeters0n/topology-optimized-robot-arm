@@ -1,0 +1,55 @@
+# Sheet 2: everything above the J1 bearing. Power trunk, locks, sensors, gripper.
+metadata: {title: "Robot arm harness, sheet 2: arm"}
+options: {fontname: Arial, bgcolor: WH, color_mode: SHORT}
+templates:
+  - &pwr {type: SERVO42D power terminal, pinlabels: [V+, GND, COM, EN, STP, DIR], hide_disconnected_pins: true}
+  - &sig {type: SERVO42D signal terminal, pinlabels: [EVCC, EGND, IN_1, CAN_H, CAN_L], hide_disconnected_pins: true}
+  - &hall {type: A3144 hall sensor, pinlabels: [VCC, GND, OUT]}
+  - &hw {gauge: 26 AWG, colors: [RD, BK, WH], type: ribbon}
+connectors:
+  ARM: {type: GX20-10 plug, subtype: male, pinlabels: [24V_J2, 24V_TRUNK, GND_J2, GND_TRUNK, 24V_LOCK, LOCK2-, LOCK3-, 6V_SERVO, SERVO_GND, PWM]}
+  SP1: {type: "Lever splice set 1, at the elbow", pinlabels: [24V_M, GND]}
+  SP2: {type: "Lever splice set 2, at the wrist motor", pinlabels: [24V_M, GND]}
+  J2PWR: {<<: *pwr, notes: "ID 2"}
+  J3PWR: {<<: *pwr, notes: "ID 3"}
+  J4PWR: {<<: *pwr, notes: "ID 4"}
+  J5PWR: {<<: *pwr, notes: "ID 5"}
+  SOL2: {type: "JF-0530B 24 V, J2 lock", pinlabels: [+, "-"], notes: "1N4007 across the coil"}
+  SOL3: {type: "JF-0530B 24 V, J3 lock", pinlabels: [+, "-"], notes: "1N4007 across the coil"}
+  SERVO: {type: "DS3218 servo lead, JST extension", pinlabels: [GND, V+, PWM]}
+  J2SIG: {<<: *sig}
+  J3SIG: {<<: *sig}
+  J4SIG: {<<: *sig}
+  J5SIG: {<<: *sig}
+  HALL2: {<<: *hall}
+  HALL3: {<<: *hall}
+  HALL4: {<<: *hall}
+  HALL5: {<<: *hall}
+cables:
+  W20: {gauge: 20 AWG, length: 0.6, colors: [RD, BK], type: silicone}
+  W21: {gauge: 18 AWG, length: 0.9, colors: [RD, BK], type: silicone}
+  W22: {gauge: 22 AWG, length: 0.6, colors: [OG, BU], type: hook-up wire}
+  W23: {gauge: 22 AWG, length: 0.9, colors: [OG, VT], type: hook-up wire}
+  W24: {gauge: 20 AWG, length: 1.6, colors: [BN, RD, YE], type: silicone}
+  W25: {gauge: 20 AWG, length: 0.2, colors: [RD, BK], type: silicone}
+  W26: {gauge: 18 AWG, length: 0.4, colors: [RD, BK], type: silicone}
+  W27: {gauge: 20 AWG, length: 0.2, colors: [RD, BK], type: silicone}
+  W28: {gauge: 20 AWG, length: 0.4, colors: [RD, BK], type: silicone}
+  W32: {<<: *hw, length: 0.2}
+  W33: {<<: *hw, length: 0.2}
+  W34: {<<: *hw, length: 0.3}
+  W35: {<<: *hw, length: 0.2}
+connections:
+  - [{ARM: [24V_J2, GND_J2]}, {W20: [1, 2]}, {J2PWR: [V+, GND]}]
+  - [{ARM: [24V_TRUNK, GND_TRUNK]}, {W21: [1, 2]}, {SP1: [24V_M, GND]}]
+  - [{ARM: [24V_LOCK, LOCK2-]}, {W22: [1, 2]}, {SOL2: [1, 2]}]
+  - [{ARM: [24V_LOCK, LOCK3-]}, {W23: [1, 2]}, {SOL3: [1, 2]}]
+  - [{SP1: [24V_M, GND]}, {W25: [1, 2]}, {J3PWR: [V+, GND]}]
+  - [{SP1: [24V_M, GND]}, {W26: [1, 2]}, {SP2: [24V_M, GND]}]
+  - [{SP2: [24V_M, GND]}, {W27: [1, 2]}, {J4PWR: [V+, GND]}]
+  - [{SP2: [24V_M, GND]}, {W28: [1, 2]}, {J5PWR: [V+, GND]}]
+  - [{ARM: [SERVO_GND, 6V_SERVO, PWM]}, {W24: [1, 2, 3]}, {SERVO: [1, 2, 3]}]
+  - [{J2SIG: [EVCC, EGND, IN_1]}, {W32: [1, 2, 3]}, {HALL2: [1, 2, 3]}]
+  - [{J3SIG: [EVCC, EGND, IN_1]}, {W33: [1, 2, 3]}, {HALL3: [1, 2, 3]}]
+  - [{J4SIG: [EVCC, EGND, IN_1]}, {W34: [1, 2, 3]}, {HALL4: [1, 2, 3]}]
+  - [{J5SIG: [EVCC, EGND, IN_1]}, {W35: [1, 2, 3]}, {HALL5: [1, 2, 3]}]

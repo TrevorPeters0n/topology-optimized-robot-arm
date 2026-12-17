@@ -1,0 +1,26 @@
+{
+ "forearm to wrist and gripper": {
+  "gap_mm": 1.0,
+  "a": "fore_link",
+  "b": "roll_hub_80T",
+  "pose": [
+   0,
+   0,
+   0,
+   110,
+   0
+  ]
+ },
+ "upper arm to forearm and wrist": {
+  "gap_mm": 2.0,
+  "a": "upper_link",
+  "b": "fore_link",
+  "pose": [
+   0,
+   0,
+   -150,
+   -110,
+   0
+  ]
+ }
+}

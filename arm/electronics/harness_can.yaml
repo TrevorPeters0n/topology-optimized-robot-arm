@@ -1,0 +1,28 @@
+# Sheet 3: the CAN bus. One daisy chain of shielded twisted pair, terminated at both ends only.
+metadata: {title: "Robot arm harness, sheet 3: CAN bus"}
+options: {fontname: Arial, bgcolor: WH, color_mode: SHORT}
+templates:
+  - &pair {gauge: 24 AWG, colors: [YE, GN], shield: true, type: shielded twisted pair}
+connectors:
+  USBCAN: {type: CANable 2.0, pinlabels: [CAN_H, CAN_L, GND], notes: "bus end: 120 ohm ON"}
+  BASE: {type: "Base node 0x20, 0x21", pinlabels: [CAN_H, CAN_L, GND], notes: "remove the 120 ohm on the SN65HVD230 board"}
+  J1SIG: {type: J1 drive ID 1, pinlabels: [CAN_H, CAN_L, EGND], notes: "jumper OFF"}
+  J2SIG: {type: J2 drive ID 2, pinlabels: [CAN_H, CAN_L, EGND], notes: "jumper OFF"}
+  J3SIG: {type: J3 drive ID 3, pinlabels: [CAN_H, CAN_L, EGND], notes: "jumper OFF"}
+  J4SIG: {type: J4 drive ID 4, pinlabels: [CAN_H, CAN_L, EGND], notes: "jumper OFF"}
+  J5SIG: {type: J5 drive ID 5, pinlabels: [CAN_H, CAN_L, EGND], notes: "bus end: 120 ohm jumper ON"}
+cables:
+  W11: {<<: *pair, length: 0.2, colors: [YE, GN, BK]}
+  W12: {<<: *pair, length: 0.5}
+  W40: {<<: *pair, length: 0.6}
+  W41: {<<: *pair, length: 0.6}
+  W42: {<<: *pair, length: 0.4}
+  W44: {<<: *pair, length: 0.4}
+connections:
+  - [{USBCAN: [1, 2, 3]}, {W11: [1, 2, 3]}, {BASE: [1, 2, 3]}]
+  - [{BASE: [1, 2]}, {W12: [1, 2]}, {J1SIG: [1, 2]}]
+  - [{J1SIG: [1, 2]}, {W40: [1, 2]}, {J2SIG: [1, 2]}]
+  - [{J2SIG: [1, 2]}, {W41: [1, 2]}, {J3SIG: [1, 2]}]
+  - [{J3SIG: [1, 2]}, {W42: [1, 2]}, {J4SIG: [1, 2]}]
+  - [{J4SIG: [1, 2]}, {W44: [1, 2]}, {J5SIG: [1, 2]}]
+  - [{BASE: [GND]}, {W12: [s]}]

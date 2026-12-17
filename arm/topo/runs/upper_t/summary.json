@@ -1,0 +1,380 @@
+{
+  "compliance_Nmm": [
+    28.229894741270385,
+    12.154138382210116,
+    45.63449030222121,
+    15.559772655039145,
+    35.82211715802168,
+    12.710138920056389,
+    14.280512987207418,
+    318.7832393217229
+  ],
+  "final_part": {
+    "core_volume_mm3": 94089.51792463748,
+    "load_cases": [
+      {
+        "compliance_Nmm": 27.016773263868192,
+        "name": "Static, arm horizontal",
+        "peak_at_supports_and_loads_MPa": 7.3879475593566895,
+        "peak_von_mises_MPa": 1.8423603251576424
+      },
+      {
+        "compliance_Nmm": 11.661185644772983,
+        "name": "Max My",
+        "peak_at_supports_and_loads_MPa": 3.4471707344055176,
+        "peak_von_mises_MPa": 1.3413740728261505
+      },
+      {
+        "compliance_Nmm": 43.494310407697434,
+        "name": "Max Mx",
+        "peak_at_supports_and_loads_MPa": 6.387943267822266,
+        "peak_von_mises_MPa": 3.7130017730508174
+      },
+      {
+        "compliance_Nmm": 15.011110075380904,
+        "name": "Max Mz",
+        "peak_at_supports_and_loads_MPa": 2.7528383833276124,
+        "peak_von_mises_MPa": 2.7528383833276124
+      },
+      {
+        "compliance_Nmm": 34.27417033492673,
+        "name": "Max Fz",
+        "peak_at_supports_and_loads_MPa": 8.526605606079102,
+        "peak_von_mises_MPa": 2.7845655844757693
+      },
+      {
+        "compliance_Nmm": 11.952631061829138,
+        "name": "Max Fx",
+        "peak_at_supports_and_loads_MPa": 3.156548261642456,
+        "peak_von_mises_MPa": 1.7877522095839198
+      },
+      {
+        "compliance_Nmm": 13.55548980418041,
+        "name": "Max Fy",
+        "peak_at_supports_and_loads_MPa": 5.234563827514648,
+        "peak_von_mises_MPa": 2.2237563077247353
+      },
+      {
+        "compliance_Nmm": 307.10580647560477,
+        "name": "Power loss, J2 lock impact",
+        "peak_at_supports_and_loads_MPa": 23.588211059570313,
+        "peak_von_mises_MPa": 6.136075492833355
+      }
+    ],
+    "min_safety_factor": 4.327553918404846,
+    "orientations": [
+      {
+        "height_mm": 26.0,
+        "name": "+Y",
+        "plate_area_mm2": 23716.116690704068,
+        "safety_factor": 4.327553918404846,
+        "support_share": 0.03368916633499408
+      },
+      {
+        "height_mm": 368.48348582206506,
+        "name": "+X",
+        "plate_area_mm2": 398.3970185852965,
+        "safety_factor": 3.409182229300255,
+        "support_share": 0.03829988511533152
+      },
+      {
+        "height_mm": 242.7265524194903,
+        "name": "+X-Y+Z",
+        "plate_area_mm2": 21.584899240116716,
+        "safety_factor": 3.6668977330979837,
+        "support_share": 0.06437996127381738
+      },
+      {
+        "height_mm": 242.7373683927587,
+        "name": "+X-Y-Z",
+        "plate_area_mm2": 24.61988055718349,
+        "safety_factor": 3.6258568362205703,
+        "support_share": 0.0714262275625444
+      },
+      {
+        "height_mm": 280.1537794387872,
+        "name": "+X-Z",
+        "plate_area_mm2": 21.47484775395388,
+        "safety_factor": 3.672536392346898,
+        "support_share": 0.07897899195652912
+      },
+      {
+        "height_mm": 280.2272863642657,
+        "name": "+X+Z",
+        "plate_area_mm2": 20.43305631950503,
+        "safety_factor": 3.7825906422888913,
+        "support_share": 0.0735300697216185
+      },
+      {
+        "height_mm": 91.88784953658049,
+        "name": "+Z",
+        "plate_area_mm2": 5126.815132176091,
+        "safety_factor": 4.641706155875464,
+        "support_share": 0.10829563226690353
+      },
+      {
+        "height_mm": 91.88784953658049,
+        "name": "-Z",
+        "plate_area_mm2": 4562.3652657801695,
+        "safety_factor": 4.641706155875464,
+        "support_share": 0.11182146941387835
+      },
+      {
+        "height_mm": 82.05612423966777,
+        "name": "+Y+Z",
+        "plate_area_mm2": 320.9942481641968,
+        "safety_factor": 5.378030292658946,
+        "support_share": 0.1446292026245252
+      },
+      {
+        "height_mm": 82.06525483563536,
+        "name": "+Y-Z",
+        "plate_area_mm2": 373.8534160627627,
+        "safety_factor": 5.378030292658946,
+        "support_share": 0.1532937872634409
+      },
+      {
+        "height_mm": 82.06525483563536,
+        "name": "-Y+Z",
+        "plate_area_mm2": 370.57208013414504,
+        "safety_factor": 5.378030292658946,
+        "support_share": 0.17728019171818965
+      },
+      {
+        "height_mm": 82.05612423966777,
+        "name": "-Y-Z",
+        "plate_area_mm2": 258.22023329049824,
+        "safety_factor": 5.378030292658946,
+        "support_share": 0.17581306964230203
+      },
+      {
+        "height_mm": 26.0,
+        "name": "-Y",
+        "plate_area_mm2": 6725.006573774977,
+        "safety_factor": 4.327553918404846,
+        "support_share": 0.21257456438660088
+      },
+      {
+        "height_mm": 368.48348582206506,
+        "name": "-X",
+        "plate_area_mm2": 10.175281208323344,
+        "safety_factor": 3.409182229300255,
+        "support_share": 0.044101851342761206
+      },
+      {
+        "height_mm": 231.19258733635758,
+        "name": "+X+Y+Z",
+        "plate_area_mm2": 1.4605986663813637,
+        "safety_factor": 4.6936445828575595,
+        "support_share": 0.05857794092908416
+      },
+      {
+        "height_mm": 242.7265524194903,
+        "name": "-X+Y-Z",
+        "plate_area_mm2": 0.8141763657558955,
+        "safety_factor": 3.6668977330979837,
+        "support_share": 0.05567797900656733
+      },
+      {
+        "height_mm": 242.7373683927587,
+        "name": "-X+Y+Z",
+        "plate_area_mm2": 0.3913502276976303,
+        "safety_factor": 3.6258568362205703,
+        "support_share": 0.05214358727566555
+      },
+      {
+        "height_mm": 280.2272863642657,
+        "name": "-X-Z",
+        "plate_area_mm2": 10.956545818477325,
+        "safety_factor": 3.7825906422888913,
+        "support_share": 0.06290502666028445
+      },
+      {
+        "height_mm": 231.06640143256112,
+        "name": "+X+Y-Z",
+        "plate_area_mm2": 4.859303006524784,
+        "safety_factor": 3.8452825197663074,
+        "support_share": 0.06547551908999852
+      },
+      {
+        "height_mm": 280.1537794387872,
+        "name": "-X+Z",
+        "plate_area_mm2": 10.628992017546667,
+        "safety_factor": 3.672536392346898,
+        "support_share": 0.07349499500730348
+      },
+      {
+        "height_mm": 264.3902862811505,
+        "name": "+X+Y",
+        "plate_area_mm2": 3.198444761977359,
+        "safety_factor": 4.245608689949348,
+        "support_share": 0.07561508240987481
+      },
+      {
+        "height_mm": 231.19258733635758,
+        "name": "-X-Y-Z",
+        "plate_area_mm2": 0.6807120207730145,
+        "safety_factor": 4.6936445828575595,
+        "support_share": 0.07458396890606109
+      },
+      {
+        "height_mm": 231.06640143256112,
+        "name": "-X-Y+Z",
+        "plate_area_mm2": 0.5792855070124813,
+        "safety_factor": 3.8452825197663074,
+        "support_share": 0.07649756576280889
+      },
+      {
+        "height_mm": 278.28282401584977,
+        "name": "-X+Y",
+        "plate_area_mm2": 1.1280095073308818,
+        "safety_factor": 3.389780780792471,
+        "support_share": 0.0835516247007068
+      },
+      {
+        "height_mm": 278.28282401584977,
+        "name": "+X-Y",
+        "plate_area_mm2": 8.941719717951385,
+        "safety_factor": 3.389780780792471,
+        "support_share": 0.11037814370105006
+      },
+      {
+        "height_mm": 264.3902862811505,
+        "name": "-X-Y",
+        "plate_area_mm2": 0.604931177571431,
+        "safety_factor": 4.245608689949348,
+        "support_share": 0.11013539464784419
+      }
+    ],
+    "print_easiest": {
+      "governed_by": "layer bond sheared",
+      "governing_case": "Power loss, J2 lock impact",
+      "height_mm": 26.0,
+      "name": "+Y",
+      "plate_area_mm2": 23716.116690704068,
+      "plate_side": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "safety_factor": 4.327553918404846,
+      "support_share": 0.03368916633499408,
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "print_infill": 1.0,
+    "print_strongest": {
+      "governed_by": "in the layers",
+      "governing_case": "Power loss, J2 lock impact",
+      "height_mm": 86.13030081810575,
+      "name": "(0.02, 0.70, -0.72)",
+      "plate_area_mm2": 62.89458569211645,
+      "plate_side": [
+        -0.01819523299970797,
+        -0.6956175741951494,
+        0.7181818181818183
+      ],
+      "safety_factor": 5.378030292658946,
+      "support_share": 0.13298327460229992,
+      "up": [
+        0.01819523299970797,
+        0.6956175741951494,
+        -0.7181818181818183
+      ]
+    },
+    "print_wall_mm": 1.6,
+    "printed_mass_g": 245.59022812700195,
+    "printed_volume_mm3": 236144.45012211727,
+    "solid_mass_g": 245.59022812700195,
+    "solid_volume_mm3": 236144.45012211727,
+    "suggested_orientation": "+Y"
+  },
+  "gpu_buffer_bytes_peak": 1124093320,
+  "grayness": 0.009942860790134784,
+  "iterations": 30,
+  "length_scale_g": 1.0000190040956633e-06,
+  "load_cases": [
+    {
+      "compliance_Nmm": 28.229894358799836,
+      "enabled": true,
+      "max_displacement_mm": 0.5908844470977783,
+      "max_von_mises_MPa": 4.291379928588867,
+      "name": "Static, arm horizontal",
+      "p999_von_mises_MPa": 2.5301530361175537,
+      "safety_factor": 7.689834167363358
+    },
+    {
+      "compliance_Nmm": 12.154138578624211,
+      "enabled": true,
+      "max_displacement_mm": 0.6541487574577332,
+      "max_von_mises_MPa": 1.9803146123886108,
+      "name": "Max My",
+      "p999_von_mises_MPa": 1.1036535501480103,
+      "safety_factor": 16.664018834964885
+    },
+    {
+      "compliance_Nmm": 45.6344901569,
+      "enabled": true,
+      "max_displacement_mm": 1.4192185401916504,
+      "max_von_mises_MPa": 3.5311191082000732,
+      "name": "Max Mx",
+      "p999_von_mises_MPa": 2.3452069759368896,
+      "safety_factor": 9.34547914947598
+    },
+    {
+      "compliance_Nmm": 15.559772570940536,
+      "enabled": true,
+      "max_displacement_mm": 1.4262182712554932,
+      "max_von_mises_MPa": 2.466508388519287,
+      "name": "Max Mz",
+      "p999_von_mises_MPa": 1.3897583484649658,
+      "safety_factor": 13.379236881416329
+    },
+    {
+      "compliance_Nmm": 35.82211728941196,
+      "enabled": true,
+      "max_displacement_mm": 1.0189861059188843,
+      "max_von_mises_MPa": 5.105953216552734,
+      "name": "Max Fz",
+      "p999_von_mises_MPa": 2.741638422012329,
+      "safety_factor": 6.463043941142851
+    },
+    {
+      "compliance_Nmm": 12.710138926771538,
+      "enabled": true,
+      "max_displacement_mm": 0.932335376739502,
+      "max_von_mises_MPa": 1.9176000356674194,
+      "name": "Max Fx",
+      "p999_von_mises_MPa": 1.2567318677902222,
+      "safety_factor": 17.209010943991963
+    },
+    {
+      "compliance_Nmm": 14.280512915031853,
+      "enabled": true,
+      "max_displacement_mm": 1.027668833732605,
+      "max_von_mises_MPa": 3.2171850204467773,
+      "name": "Max Fy",
+      "p999_von_mises_MPa": 1.5155545473098755,
+      "safety_factor": 10.257414413615919
+    },
+    {
+      "compliance_Nmm": 318.7832302589969,
+      "enabled": true,
+      "max_displacement_mm": 1.8271431922912598,
+      "max_von_mises_MPa": 13.583436012268066,
+      "name": "Power loss, J2 lock impact",
+      "p999_von_mises_MPa": 7.9161696434021,
+      "safety_factor": 2.429429488252869
+    }
+  ],
+  "mass_g": 239.48954339539767,
+  "material_volume_mm3": 230278.4071109593,
+  "min_safety_factor": 2.429429488252869,
+  "objective_Nmm": 173.68324484846852,
+  "seconds": 230.24439619999612,
+  "stop_reason": "maximum iteration count",
+  "volume_fraction": 0.2997601005858553
+}

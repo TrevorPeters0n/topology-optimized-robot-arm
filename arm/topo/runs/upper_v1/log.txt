@@ -1,0 +1,263 @@
+WARNING: The clear zone of 'J2 hub rim' cuts through 'J2 hub (coupling)'. A hole's bolt path (or the space in front of a pad) is kept empty, so it cuts through this feature.
+NOTE: Keep-out 'EG17 pilot' makes an opening in 'J3 web'. Keep-outs win over features, so the plate gets an opening there (e.g. for a motor's shaft).
+Generate: 5 features, 12 keep-outs; envelope voxels: 699863 design + 68346 feature voxels of 1 mm
+Coarse-to-fine: stage 1 on 1.5 mm voxels up to beta = 8
+Grid 256 x 32 x 64 voxels of 1.5 mm (524288 elements, 1653795 dofs)
+Material ABS (FDM): E = 2100 MPa, nu = 0.35
+Volume fraction limit 0.300, filter radius 3 mm, optimizer MMA (GPU), device NVIDIA GeForce RTX 3050 6GB Laptop GPU
+Multigrid levels: 6
+GPU memory: 188.1 MB in solver buffers (peak 188.1 MB); device total 6144 MB, in use by all processes 1224 MB
+ iter     obj [N mm]   volume   change      p   beta  PCG its time [s]
+    1   2.349980e+02   0.2939   0.1457   1.00    0.0      247    1.304
+    2   2.059824e+02   0.2896   0.1186   1.00    0.0      208    1.024
+    3   1.852204e+02   0.2926   0.1204   1.00    0.0      204    0.992
+    4   1.706512e+02   0.2943   0.1217   1.00    0.0      197    0.932
+    5   1.600707e+02   0.2959   0.1188   1.00    0.0      193    0.906
+    6   1.870822e+02   0.2975   0.1157   1.25    0.0      218    1.106
+    7   1.773052e+02   0.2971   0.1028   1.25    0.0      174    0.825
+    8   1.701311e+02   0.2982   0.0944   1.25    0.0      174    0.876
+    9   1.650799e+02   0.2987   0.0885   1.25    0.0      173    0.837
+   10   1.611710e+02   0.2989   0.0769   1.25    0.0      166    0.806
+   11   1.813313e+02   0.2991   0.1175   1.50    0.0      235    1.132
+   12   1.747239e+02   0.2984   0.1010   1.50    0.0      220    1.026
+   13   1.698628e+02   0.2989   0.1004   1.50    0.0      207    0.979
+   14   1.662937e+02   0.2992   0.1089   1.50    0.0      190    0.894
+   15   1.635741e+02   0.2994   0.1201   1.50    0.0      185    0.868
+   16   1.759779e+02   0.2996   0.1541   1.75    0.0      292    1.300
+   17   1.715412e+02   0.2993   0.1192   1.75    0.0      266    1.186
+   18   1.692260e+02   0.2996   0.1138   1.75    0.0      239    1.074
+   19   1.679141e+02   0.2998   0.0921   1.75    0.0      226    1.023
+   20   1.670228e+02   0.2998   0.0993   1.75    0.0      221    0.995
+   21   1.768819e+02   0.2999   0.1319   2.00    0.0      334    1.454
+   22   1.748578e+02   0.2998   0.0979   2.00    0.0      279    1.223
+   23   1.741901e+02   0.2999   0.0871   2.00    0.0      243    1.104
+   24   1.737766e+02   0.2999   0.0798   2.00    0.0      236    1.055
+   25   1.734915e+02   0.3000   0.0670   2.00    0.0      222    1.001
+   26   1.825976e+02   0.3000   0.0860   2.25    0.0      375    1.621
+   27   1.813726e+02   0.2999   0.0788   2.25    0.0      307    1.326
+   28   1.811084e+02   0.3000   0.0633   2.25    0.0      257    1.134
+   29   1.809396e+02   0.3000   0.0645   2.25    0.0      243    1.078
+   30   1.808123e+02   0.3000   0.0542   2.25    0.0      233    1.042
+   31   1.895433e+02   0.3000   0.0792   2.50    0.0      407    1.743
+   32   1.886024e+02   0.3000   0.0702   2.50    0.0      314    1.351
+   33   1.884567e+02   0.3000   0.0628   2.50    0.0      261    1.146
+   34   1.883566e+02   0.3000   0.0515   2.50    0.0      252    1.109
+   35   1.882746e+02   0.3000   0.0506   2.50    0.0      238    1.057
+   36   1.967598e+02   0.3000   0.0607   2.75    0.0      408    1.748
+   37   1.959622e+02   0.3000   0.0621   2.75    0.0      295    1.278
+   38   1.958642e+02   0.3000   0.0595   2.75    0.0      263    1.156
+   39   1.957834e+02   0.3000   0.0513   2.75    0.0      253    1.119
+   40   1.957072e+02   0.3000   0.0510   2.75    0.0      250    1.115
+   41   1.998215e+02   0.3002   0.1553   3.00    1.0      387    1.816
+   42   1.933931e+02   0.3023   0.1451   3.00    1.0      413    1.743
+   43   1.918748e+02   0.3043   0.1451   3.00    1.0      364    1.549
+   44   1.910405e+02   0.3057   0.1518   3.00    1.0      350    1.488
+   45   1.901656e+02   0.3070   0.1518   3.00    1.0      343    1.461
+   46   1.896676e+02   0.3079   0.1460   3.00    1.0      326    1.398
+   47   1.892212e+02   0.3085   0.1507   3.00    1.0      301    1.297
+   48   1.889396e+02   0.3090   0.1507   3.00    1.0      299    1.286
+   49   1.780749e+02   0.3121   0.1180   3.00    2.0      426    1.802
+   50   1.777792e+02   0.3126   0.1380   3.00    2.0      303    1.322
+   51   1.773745e+02   0.3132   0.1272   3.00    2.0      301    1.309
+   52   1.770657e+02   0.3137   0.1270   3.00    2.0      309    1.341
+   53   1.767508e+02   0.3142   0.1291   3.00    2.0      315    1.359
+   54   1.764830e+02   0.3148   0.1269   3.00    2.0      321    1.384
+   55   1.762501e+02   0.3152   0.1272   3.00    2.0      327    1.403
+   56   1.760149e+02   0.3157   0.1360   3.00    2.0      328    1.401
+   57   1.533833e+02   0.3232   0.1991   3.00    4.0      501    2.096
+   58   1.525815e+02   0.3250   0.1989   3.00    4.0      428    1.789
+   59   1.519997e+02   0.3268   0.1991   3.00    4.0      418    1.751
+   60   1.515424e+02   0.3287   0.1991   3.00    4.0      389    1.639
+   61   1.512705e+02   0.3303   0.1773   3.00    4.0      378    1.591
+   62   1.510473e+02   0.3316   0.0900   3.00    4.0      354    1.500
+   63   1.510131e+02   0.3317   0.0791   3.00    4.0      242    1.056
+   64   1.509833e+02   0.3317   0.0950   3.00    4.0      277    1.176
+   65   1.319508e+02   0.3400   0.2115   3.00    8.0     2267    8.515
+   66   1.319430e+02   0.3402   0.2671   3.00    8.0     1205    4.518
+   67   1.319577e+02   0.3403   0.2724   3.00    8.0      740    2.824
+   68   1.321454e+02   0.3404   0.2329   3.00    8.0      725    2.768
+   69   1.323071e+02   0.3404   0.2329   3.00    8.0      644    2.472
+   70   1.324888e+02   0.3405   0.2329   3.00    8.0      647    2.478
+   71   1.326960e+02   0.3403   0.2670   3.00    8.0      637    2.444
+   72   1.329041e+02   0.3402   0.2062   3.00    8.0      636    2.428
+   73   1.329909e+02   0.3401   0.1613   3.00    8.0      617    2.368
+   74   1.330662e+02   0.3401   0.1721   3.00    8.0      572    2.201
+   75   1.330948e+02   0.3401   0.1468   3.00    8.0      598    2.286
+   76   1.331473e+02   0.3401   0.1389   3.00    8.0      577    2.214
+   77   1.331336e+02   0.3401   0.1638   3.00    8.0      561    2.157
+   78   1.331424e+02   0.3401   0.1259   3.00    8.0      521    2.007
+   79   1.331284e+02   0.3401   0.1372   3.00    8.0      493    1.911
+Stopped: objective plateau
+Stage done: 79 iterations in 124.6 s
+Coarse-to-fine: stage 2 on 1 mm voxels from beta = 8
+Grid 384 x 32 x 96 voxels of 1 mm (1179648 elements, 3697155 dofs)
+Material ABS (FDM): E = 2100 MPa, nu = 0.35
+Volume fraction limit 0.300, filter radius 3 mm, optimizer MMA (GPU), device NVIDIA GeForce RTX 3050 6GB Laptop GPU
+Multigrid levels: 6
+GPU memory: 585.8 MB in solver buffers (peak 585.8 MB); device total 6144 MB, in use by all processes 1644 MB
+ iter     obj [N mm]   volume   change      p   beta  PCG its time [s]
+    1   1.638397e+02   0.3191   0.3458   3.00    8.0     1003   12.084
+    2   1.617997e+02   0.3243   0.3038   3.00    8.0      795    9.230
+    3   1.571153e+02   0.3316   0.2849   3.00    8.0      790    8.531
+    4   1.560154e+02   0.3344   0.2216   3.00    8.0      725    7.706
+    5   1.564484e+02   0.3347   0.2245   3.00    8.0      651    6.940
+    6   1.573274e+02   0.3346   0.1935   3.00    8.0      629    6.760
+    7   1.586088e+02   0.3341   0.2756   3.00    8.0      632    6.777
+    8   1.582141e+02   0.3347   0.3232   3.00    8.0      677    7.198
+    9   1.595359e+02   0.3341   0.1833   3.00    8.0      664    7.265
+   10   1.619703e+02   0.3327   0.3621   3.00    8.0      662    7.094
+   11   1.625116e+02   0.3318   0.4176   3.00    8.0      666    7.070
+   12   1.606237e+02   0.3336   0.4121   3.00    8.0      688    7.342
+   13   1.630586e+02   0.3321   0.4079   3.00    8.0      652    6.991
+   14   1.624194e+02   0.3324   0.3820   3.00    8.0      685    7.358
+   15   1.639962e+02   0.3313   0.4050   3.00    8.0      674    7.617
+   16   1.655518e+02   0.3301   0.4287   3.00    8.0      677    7.622
+   17   1.623721e+02   0.3327   0.4204   3.00    8.0      733    8.221
+   18   1.634867e+02   0.3321   0.3959   3.00    8.0      645    7.164
+   19   1.650501e+02   0.3311   0.3735   3.00    8.0      655    7.554
+   20   1.647752e+02   0.3310   0.3816   3.00    8.0      670    7.185
+   21   1.661113e+02   0.3299   0.4187   3.00    8.0      630    6.835
+   22   1.642647e+02   0.3318   0.4196   3.00    8.0      704    7.809
+   23   1.646190e+02   0.3315   0.3686   3.00    8.0      721    7.937
+   24   1.660023e+02   0.3306   0.3893   3.00    8.0      620    6.937
+   25   1.676401e+02   0.3293   0.3965   3.00    8.0      690    7.779
+   26   1.562540e+02   0.3325   0.6532   3.00   16.0      780    8.368
+   27   1.566994e+02   0.3319   0.7391   3.00   16.0      691    7.925
+   28   1.545862e+02   0.3358   0.6650   3.00   16.0      730    7.948
+   29   1.564675e+02   0.3329   0.6860   3.00   16.0      693    7.375
+   30   1.568329e+02   0.3334   0.6958   3.00   16.0      653    7.059
+   31   1.568643e+02   0.3331   0.6887   3.00   16.0      685    7.317
+   32   1.576812e+02   0.3334   0.7194   3.00   16.0      650    7.190
+   33   1.570108e+02   0.3324   0.7291   3.00   16.0      694    7.721
+   34   1.572776e+02   0.3328   0.6725   3.00   16.0      671    7.289
+   35   1.538566e+02   0.3317   0.9382   3.00   32.0      725    7.961
+   36   1.581698e+02   0.3250   0.8690   3.00   32.0      752    8.275
+   37   1.611555e+02   0.3210   0.8922   3.00   32.0      796    8.474
+   38   1.639320e+02   0.3177   0.9072   3.00   32.0      721    7.660
+   39   1.663673e+02   0.3145   0.9383   3.00   32.0      717    7.622
+   40   1.684551e+02   0.3116   0.9470   3.00   32.0      779    8.269
+   41   1.701907e+02   0.3093   0.8129   3.00   32.0      745    7.910
+   42   1.717166e+02   0.3074   0.7269   3.00   32.0      728    7.717
+   43   1.732146e+02   0.3056   0.7126   3.00   32.0      746    7.876
+   44   1.747814e+02   0.3038   0.7050   3.00   32.0      774    8.125
+   45   1.762735e+02   0.3021   1.0000   3.00   32.0      784    8.302
+   46   1.777604e+02   0.3004   0.7004   3.00   32.0      804    8.971
+   47   1.787615e+02   0.2993   0.5199   3.00   32.0      758    8.396
+   48   1.787733e+02   0.2992   0.6769   3.00   32.0      721    8.102
+   49   1.784064e+02   0.2994   0.7827   3.00   32.0      736    7.983
+   50   1.779575e+02   0.2996   0.7427   3.00   32.0      775    8.296
+   51   1.774006e+02   0.2997   0.8083   3.00   32.0      768    8.242
+   52   1.768514e+02   0.2999   0.8963   3.00   32.0      753    8.084
+   53   1.755802e+02   0.3003   0.8299   3.00   32.0      743    8.079
+   54   1.752376e+02   0.2993   0.8031   3.00   32.0      761    8.164
+   55   1.750262e+02   0.2997   0.6818   3.00   32.0      730    8.016
+   56   1.749599e+02   0.2997   0.6594   3.00   32.0      658    7.121
+   57   1.746454e+02   0.2999   0.6054   3.00   32.0      690    7.365
+   58   1.745189e+02   0.2999   0.6391   3.00   32.0      671    7.252
+   59   1.743311e+02   0.2999   0.5724   3.00   32.0      625    6.811
+   60   1.742268e+02   0.2999   0.5806   3.00   32.0      642    6.928
+   61   1.740687e+02   0.2999   0.5233   3.00   32.0      655    7.027
+   62   1.739365e+02   0.2999   0.4922   3.00   32.0      625    6.752
+   63   1.738084e+02   0.3000   0.4759   3.00   32.0      668    7.321
+   64   1.736863e+02   0.3000   0.5362   3.00   32.0      611    6.694
+   65   1.735717e+02   0.3000   0.4380   3.00   32.0      655    7.030
+   66   1.734703e+02   0.3000   0.5528   3.00   32.0      688    7.329
+   67   1.733732e+02   0.3000   0.5692   3.00   32.0      665    7.107
+   68   1.732864e+02   0.3000   0.6288   3.00   32.0      678    7.270
+   69   1.731887e+02   0.3000   0.6577   3.00   32.0      652    7.057
+   70   1.731088e+02   0.3000   0.6326   3.00   32.0      595    6.481
+   71   1.730162e+02   0.3000   0.4540   3.00   32.0      647    7.073
+   72   1.729413e+02   0.3000   0.4568   3.00   32.0      628    6.769
+   73   1.728713e+02   0.3000   0.5198   3.00   32.0      625    6.753
+   74   1.727940e+02   0.3000   0.4133   3.00   32.0      660    7.045
+   75   1.727256e+02   0.3000   0.4440   3.00   32.0      644    6.926
+   76   1.726560e+02   0.3000   0.5374   3.00   32.0      615    6.773
+   77   1.725872e+02   0.3000   0.5356   3.00   32.0      599    6.499
+   78   1.725229e+02   0.3000   0.4189   3.00   32.0      566    6.181
+   79   1.724594e+02   0.3000   0.5274   3.00   32.0      590    6.380
+   80   1.723997e+02   0.3000   0.6240   3.00   32.0      597    6.464
+   81   1.723359e+02   0.3000   0.4712   3.00   32.0      628    6.754
+   82   1.722701e+02   0.3000   0.3805   3.00   32.0      576    6.311
+   83   1.722177e+02   0.3000   0.4146   3.00   32.0      562    6.117
+   84   1.721614e+02   0.3000   0.6950   3.00   32.0      582    6.380
+   85   1.721042e+02   0.3000   0.4188   3.00   32.0      575    6.236
+   86   1.720620e+02   0.3000   0.3359   3.00   32.0      557    6.047
+   87   1.720283e+02   0.3000   0.4504   3.00   32.0      571    6.216
+   88   1.719931e+02   0.3000   0.3957   3.00   32.0      592    6.459
+   89   1.719571e+02   0.3000   0.3783   3.00   32.0      593    6.879
+   90   1.719188e+02   0.3000   0.4856   3.00   32.0      631    7.403
+   91   1.718840e+02   0.3000   0.4301   3.00   32.0      568    7.070
+   92   1.718441e+02   0.3000   0.2875   3.00   32.0      631    6.887
+   93   1.718074e+02   0.3000   0.4023   3.00   32.0      596    7.270
+   94   1.717773e+02   0.3000   0.3265   3.00   32.0      588    6.716
+   95   1.717428e+02   0.3000   0.5072   3.00   32.0      548    5.997
+   96   1.717199e+02   0.3000   0.4767   3.00   32.0      560    6.113
+Stopped: objective plateau
+Floating material: 33 voxels removed in 1 iterations
+Final design: weighted compliance 1.716908e+02 N mm, volume fraction 0.3000, grayness (mean 4 rho (1-rho)) 0.86 %
+Minimum member thickness constraint: g = 1.001e-06, limit 1.00e-06 (met)
+  load case 'Static, arm horizontal': compliance 3.158705e+01 N mm, PCG 71 its, true rel. residual 3.0e-06
+  load case 'Max My': compliance 1.291040e+01 N mm, PCG 62 its, true rel. residual 2.9e-06
+  load case 'Max Mx': compliance 2.617105e+01 N mm, PCG 78 its, true rel. residual 2.9e-06
+  load case 'Max Mz': compliance 1.379618e+01 N mm, PCG 73 its, true rel. residual 2.6e-06
+  load case 'Max Fz': compliance 3.917933e+01 N mm, PCG 75 its, true rel. residual 2.6e-06
+  load case 'Max Fx': compliance 1.076099e+01 N mm, PCG 61 its, true rel. residual 3.0e-06
+  load case 'Max Fy': compliance 1.372033e+01 N mm, PCG 70 its, true rel. residual 2.8e-06
+  load case 'Power loss, J2 lock impact': compliance 3.509042e+02 N mm, PCG 69 its, true rel. residual 2.6e-06
+Total time 713.1 s for 96 iterations (7.428 s / iteration)
+GPU memory: 588.7 MB in solver buffers (peak 588.7 MB); device total 6144 MB, in use by all processes 1648 MB
+Optimized field, all-or-nothing voxel model (von Mises at voxel centres, density >= 0.5; peaks at curved or stepped surfaces are unreliable here):
+  load case             compl. [N mm] max vM [MPa]  p99.9 [MPa]  safety f. max |u| [mm]
+  Static, arm horizontal    3.15870e+01        4.459        2.559       7.40       0.6456
+  Max My                  1.29104e+01        1.993        1.091      16.56       0.6238
+  Max Mx                  2.61710e+01        3.367         1.99       9.80       0.7738
+  Max Mz                  1.37962e+01        1.789        1.192      18.44        1.393
+  Max Fz                  3.91793e+01        5.335        2.787       6.19        1.019
+  Max Fx                  1.07610e+01        1.863        1.092      17.71       0.6291
+  Max Fy                  1.37203e+01        3.369        1.527       9.80       0.9346
+  Power loss, J2 lock impact    3.50904e+02        14.14        8.112       2.33        2.087
+  Lowest safety factor 2.33 (limit 2.00, yield 33 MPa).
+  Material volume 2.3046e+05 mm^3, mass 239.7 g
+Wall thickness of the export: 0.815 % of the generated surface under 3 mm, 0.225 % under 2.5 mm (one export step less); feature walls under 3 mm: 10.19 mm^2
+  Buckling (linear, voxels of 1 and 2 mm, extrapolated; 121.7 s):
+    Static, arm horizontal   buckles at about 44.1 x the loads (45.6 at 1 mm), folding most at (314.1, 54.0, 37.0)
+    Max My                   buckles at about 47.4 x the loads (48.8 at 1 mm), folding most at (321.1, 49.0, 23.0)
+    Max Mx                   buckles at about 58.2 x the loads (60 at 1 mm), folding most at (314.1, 54.0, 37.0)
+    Max Mz                   buckles at about 64.8 x the loads (66.7 at 1 mm), folding most at (337.1, 48.0, -12.0)
+    Max Fz                   buckles at about 44.5 x the loads (46.1 at 1 mm), folding most at (314.1, 54.0, 37.0)
+    Max Fx                   buckles at about 49.1 x the loads (50.6 at 1 mm), folding most at (321.1, 49.0, 23.0)
+    Max Fy                   buckles at about 58.3 x the loads (60 at 1 mm), folding most at (337.1, 48.0, -14.0)
+    Power loss, J2 lock impact buckles at about 13.6 x the loads (14.1 at 1 mm), folding most at (314.1, 54.0, 37.0)
+Final part (generated part, exact feature surfaces; partial-volume voxels at 1 mm; 211.7 s):
+  surface: 3702440 triangles, watertight, enclosed volume 2.42e+05 mm^3 (+5.01 % vs the optimized field), mass 251.7 g
+  printed with 1.6 mm walls and 100 % infill: about 252 g (solid 252 g; 30 % of the volume is deeper than the walls)
+  (printed-mass estimate: sample 0.533 mm, 3.4 s)
+  written to arm/topo/runs/upper_v1/part.stl
+  Print orientation (surface facing down > 45 deg needs support; up = build direction), with the safety factor of the part printed that way:
+    +X         3.7 % of the surface needs support (  4037 mm^2),   276 mm^2 flat on the plate, 368.3 mm tall, SF  3.14 (layers pulled apart, 'Power loss, J2 lock impact')
+    +X+Z       6.0 % of the surface needs support (  6589 mm^2),   300 mm^2 flat on the plate, 279.2 mm tall, SF  4.17 (layer bond sheared, 'Power loss, J2 lock impact')
+    +X-Z       6.4 % of the surface needs support (  6980 mm^2),   279 mm^2 flat on the plate, 279.1 mm tall, SF  3.14 (layers pulled apart, 'Power loss, J2 lock impact')
+    most support: -Y, 22.2 %; weakest of these: +X-Z, SF 3.14
+  Any angle (1836 directions, 32 checked exactly, 22.7 s):
+    easiest to print: up = (0.98, 0.00, -0.20) (the side facing (-0.98, -0.00, 0.20) goes on the plate): 3.9 % needs support, 279 mm^2 flat on the plate, 364.3 mm tall, SF 3.19 (layers pulled apart, 'Power loss, J2 lock impact'): predicted to break at about 3.19 x the loads
+    strongest:        up = (-0.02, 0.62, -0.78) (the side facing (0.02, -0.62, 0.78) goes on the plate): 11.7 % needs support, 43 mm^2 flat on the plate, 89.0 mm tall, SF 5.05 (in the layers, 'Power loss, J2 lock impact'): predicted to break at about 5.05 x the loads
+  print-ready copies (plate side at z = 0, build direction +Z) and slicer notes: arm/topo/runs/upper_v1\part_print_easiest.stl arm/topo/runs/upper_v1\part_print_strongest.stl arm/topo/runs/upper_v1\part_print.txt
+  load case             compl. [N mm] (vs field) peak vM [MPa] safety f.   at x, y, z [mm]            incl. supp. *   at x, y, z [mm]           
+  Static, arm horizontal    2.97068e+01     -5.95%         1.922     17.17   (118.64,  49.53,  34.55)           7.522   (  5.35,  49.50,  23.19)
+  Max My                  1.20721e+01     -6.49%         1.208     27.33   (290.58,  64.56, -35.44)           3.466   (  5.35,  49.50,  23.19)
+  Max Mx                  2.44139e+01     -6.71%         2.486     13.27   (159.73,  70.22,  20.68)           6.391   ( -4.20,  49.50, -23.43)
+  Max Mz                  1.30763e+01     -5.22%         1.946     16.96   (289.61,  69.49, -29.02)           1.968   ( -9.40,  48.00,  23.50)
+  Max Fz                  3.69147e+01     -5.78%         2.197     15.02   ( 24.60,  48.00, -11.50)           8.694   (  5.35,  49.50,  23.19)
+  Max Fx                  1.00310e+01     -6.78%          1.52     21.71   (120.61,  72.07, -33.93)           3.093   (  6.60,  48.00,  24.50)
+  Max Fy                  1.29359e+01     -5.72%         2.021     16.33   (119.63,  72.04,  34.06)            5.43   ( -5.13,  49.50,  23.24)
+  Power loss, J2 lock impact    3.29956e+02     -5.97%         6.538      5.05   (118.64,  49.53,  34.55)            24.1   (  5.35,  49.50,  23.19)
+  Surface stress is read slightly low on curved features: about -11 % / -7 % / -3 % for a hole 12 / 16 / 24 voxels across.
+  * The peak including the voxels next to supports and loads: a rigidly held or concentrated-load surface is a
+    singularity of the model (it grows as voxels shrink), not a material stress; the safety factor leaves it out.
+    A real bolt or pin there needs its own check (bearing, clamping).
+  Lowest safety factor of the final part printed (0.98, 0.00, -0.20), layer-aware (along the layers only, as in the table: 5.05) 3.19 (limit 2.00).
+  EXPECTED LIMIT: about 3.19 x the design loads (load case 'Power loss, J2 lock impact': 101 N = 10.3 kg, so about 322 N = 32.9 kg).
+  It BREAKS first (layers pulled apart), at (118.6, 49.5, 34.5) mm.
+  Buckling would only come at about 13.60 x, near 'J3 web', at (314.1, 54.0, 37.0) mm.
+  The strength values are typical for the material, not measured for your printer and filament.
+Wrote arm/topo/runs/upper_v1/{density.bin, design.bin, result.bin, history.csv, summary.json}

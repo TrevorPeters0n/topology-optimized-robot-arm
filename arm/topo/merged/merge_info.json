@@ -1,0 +1,86 @@
+{
+ "turret": {
+  "triangles_in": 2909076,
+  "triangles_out": 170392,
+  "watertight": true,
+  "volume_mm3": 371617.03727767593,
+  "mass_kg": 0.38648171876878296,
+  "lost_mm3": 0,
+  "bounds": [
+   [
+    -51.93,
+    -50.24,
+    96.0
+   ],
+   [
+    51.95,
+    46.0,
+    245.53
+   ]
+  ],
+  "interface_volume_mm3": 172161.34912598834,
+  "source": "topo\\runs\\turret_v2\\part.stl"
+ },
+ "fore": {
+  "triangles_in": 2583464,
+  "triangles_out": 301756,
+  "watertight": true,
+  "volume_mm3": 158674.0695997743,
+  "mass_kg": 0.16502103238376525,
+  "lost_mm3": 0,
+  "bounds": [
+   [
+    -25.0,
+    -34.0,
+    -37.95
+   ],
+   [
+    207.0,
+    46.0,
+    37.95
+   ]
+  ],
+  "interface_volume_mm3": 90294.26096113009,
+  "source": "topo\\runs\\fore_v2\\part.stl"
+ },
+ "upper": {
+  "triangles_in": 4167352,
+  "triangles_out": 233470,
+  "watertight": true,
+  "volume_mm3": 310016.8901624815,
+  "mass_kg": 0.32241756576898073,
+  "lost_mm3": 8.305563281054146e-09,
+  "bounds": [
+   [
+    -31.22,
+    48.0,
+    -45.96
+   ],
+   [
+    337.15,
+    74.0,
+    45.95
+   ]
+  ],
+  "interface_volume_mm3": 117893.61818278242,
+  "half_a": {
+   "size": [
+    181.2,
+    26.0,
+    90.9
+   ],
+   "watertight": true,
+   "lost_mm3": 0
+  },
+  "half_b": {
+   "size": [
+    187.1,
+    26.0,
+    91.9
+   ],
+   "watertight": true,
+   "lost_mm3": 0
+  },
+  "source": "topo\\runs\\upper_v2\\part.stl"
+ }
+}
